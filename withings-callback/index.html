@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Return to setup</title>
+</head>
+<body style="font:1rem/1.55 system-ui;margin:12vh auto;max-width:30rem;padding:1.5rem">
+  <h1>Return to setup</h1>
+  <p id="status">Start sign-in from the computer running setup.</p>
+  <script>
+    const query = window.location.search;
+    const code = new URLSearchParams(query).get('code');
+    if (code) {
+      document.getElementById('status').textContent =
+        'Completing sign-in on this computer. If setup is still waiting, paste this address into its prompt. Keep the address private.';
+      window.location.replace('http://127.0.0.1:8766/callback' + query);
+    }
+  </script>
+</body>
+</html>
