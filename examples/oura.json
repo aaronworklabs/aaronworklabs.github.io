@@ -1,0 +1,199 @@
+{
+  "provider": "oura",
+  "units": {
+    "duration": "s",
+    "hrv": "ms",
+    "pulse": "bpm"
+  },
+  "nights": [
+    {
+      "id": "ring-2",
+      "date": "2024-02-02",
+      "total_sleep_duration": 26220,
+      "average_hrv": 57,
+      "lowest_heart_rate": 52
+    },
+    {
+      "id": "ring-3",
+      "date": "2024-02-03",
+      "total_sleep_duration": 27240,
+      "average_hrv": 44,
+      "lowest_heart_rate": 59
+    },
+    {
+      "id": "ring-4",
+      "date": "2024-02-04",
+      "total_sleep_duration": 24420,
+      "average_hrv": 55,
+      "lowest_heart_rate": 54
+    },
+    {
+      "id": "ring-5",
+      "date": "2024-02-05",
+      "total_sleep_duration": 25440,
+      "average_hrv": 42,
+      "lowest_heart_rate": 61
+    },
+    {
+      "id": "ring-6",
+      "date": "2024-02-06",
+      "total_sleep_duration": 26520,
+      "average_hrv": 53,
+      "lowest_heart_rate": 56
+    },
+    {
+      "id": "ring-7",
+      "date": "2024-02-07",
+      "total_sleep_duration": 27540,
+      "average_hrv": 40,
+      "lowest_heart_rate": 51
+    },
+    {
+      "id": "ring-8",
+      "date": "2024-02-08",
+      "total_sleep_duration": 24720,
+      "average_hrv": 51,
+      "lowest_heart_rate": 58
+    },
+    {
+      "id": "ring-9",
+      "date": "2024-02-09",
+      "total_sleep_duration": 25740,
+      "average_hrv": 38,
+      "lowest_heart_rate": 53
+    },
+    {
+      "id": "ring-10",
+      "date": "2024-02-10",
+      "total_sleep_duration": 26820,
+      "average_hrv": 49,
+      "lowest_heart_rate": 60
+    },
+    {
+      "id": "ring-11",
+      "date": "2024-02-11",
+      "total_sleep_duration": 27840,
+      "average_hrv": 36,
+      "lowest_heart_rate": 55
+    },
+    {
+      "id": "ring-12",
+      "date": "2024-02-12",
+      "total_sleep_duration": 25020,
+      "average_hrv": 47,
+      "lowest_heart_rate": 50
+    },
+    {
+      "id": "ring-13",
+      "date": "2024-02-13",
+      "total_sleep_duration": 26040,
+      "average_hrv": 58,
+      "lowest_heart_rate": 57
+    },
+    {
+      "id": "ring-15",
+      "date": "2024-02-15",
+      "total_sleep_duration": 28140,
+      "average_hrv": 56,
+      "lowest_heart_rate": 59
+    },
+    {
+      "id": "ring-16",
+      "date": "2024-02-16",
+      "total_sleep_duration": 25320,
+      "average_hrv": 43,
+      "lowest_heart_rate": 54
+    },
+    {
+      "id": "ring-17",
+      "date": "2024-02-17",
+      "total_sleep_duration": 26340,
+      "average_hrv": 54,
+      "lowest_heart_rate": 61
+    },
+    {
+      "id": "ring-18",
+      "date": "2024-02-18",
+      "total_sleep_duration": 27420,
+      "average_hrv": 41,
+      "lowest_heart_rate": 56
+    },
+    {
+      "id": "ring-19",
+      "date": "2024-02-19",
+      "total_sleep_duration": 28440,
+      "average_hrv": 52,
+      "lowest_heart_rate": 51
+    },
+    {
+      "id": "ring-20",
+      "date": "2024-02-20",
+      "total_sleep_duration": 25620,
+      "average_hrv": 39,
+      "lowest_heart_rate": 58
+    },
+    {
+      "id": "ring-21",
+      "date": "2024-02-21",
+      "total_sleep_duration": 26640,
+      "average_hrv": 50,
+      "lowest_heart_rate": 53
+    },
+    {
+      "id": "ring-22",
+      "date": "2024-02-22",
+      "total_sleep_duration": 27720,
+      "average_hrv": 37,
+      "lowest_heart_rate": 60
+    },
+    {
+      "id": "ring-23",
+      "date": "2024-02-23",
+      "total_sleep_duration": 24840,
+      "average_hrv": 48,
+      "lowest_heart_rate": 55
+    },
+    {
+      "id": "ring-24",
+      "date": "2024-02-24",
+      "total_sleep_duration": 25920,
+      "average_hrv": 35,
+      "lowest_heart_rate": 50
+    },
+    {
+      "id": "ring-25",
+      "date": "2024-02-25",
+      "total_sleep_duration": 26940,
+      "average_hrv": 46,
+      "lowest_heart_rate": 57
+    },
+    {
+      "id": "ring-26",
+      "date": "2024-02-26",
+      "total_sleep_duration": 28020,
+      "average_hrv": 57,
+      "lowest_heart_rate": 52
+    },
+    {
+      "id": "ring-27",
+      "date": "2024-02-27",
+      "total_sleep_duration": 25140,
+      "average_hrv": 44,
+      "lowest_heart_rate": 59
+    },
+    {
+      "id": "ring-28",
+      "date": "2024-02-28",
+      "total_sleep_duration": 26220,
+      "average_hrv": 55,
+      "lowest_heart_rate": 54
+    },
+    {
+      "id": "ring-29",
+      "date": "2024-02-29",
+      "total_sleep_duration": 27240,
+      "average_hrv": 42,
+      "lowest_heart_rate": 61
+    }
+  ]
+}

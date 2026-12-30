@@ -1,0 +1,9 @@
+[
+  {"source":"Apple Watch","as_of":"2011-12-17","aging_days":14,"stale_days":30,"fix":"Export the health data again"},
+  {"source":"Oura","as_of":"2011-12-17","aging_days":14,"stale_days":30,"fix":"Download the ring data again"},
+  {"source":"Boostcamp","as_of":"2011-12-14","aging_days":14,"stale_days":30,"fix":"Copy the workouts again"},
+  {"source":"Cronometer","as_of":"2011-12-17","aging_days":14,"stale_days":30,"fix":"Export the food log again"},
+  {"source":"Withings","as_of":"2011-12-17","aging_days":14,"stale_days":60,"fix":"Export the weigh-ins again"},
+  {"source":"DEXA","as_of":"2011-11-16","aging_days":75,"stale_days":110,"fix":"Book the next scan"},
+  {"source":"Lab results","as_of":"2011-10-12","aging_days":170,"stale_days":220,"fix":"Book the next blood draw"}
+]

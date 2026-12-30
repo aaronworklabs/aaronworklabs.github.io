@@ -1,0 +1,106 @@
+#dash-root {
+  max-width: 1480px;
+  margin: 0 auto;
+}
+#loading {
+  margin: 3rem;
+  font: 1rem var(--sans);
+}
+.edition {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  font-size: 13px;
+}
+.edition strong {
+  font-weight: 600;
+  margin-right: 10px;
+}
+.edition span {
+  color: var(--fg-muted);
+  display: inline-block;
+}
+.edition button {
+  font: inherit;
+  padding: 8px 14px;
+  border: 1px solid var(--chart-axis);
+  border-radius: 6px;
+  background: var(--panel);
+  color: var(--fg);
+  cursor: pointer;
+}
+.edition button[aria-pressed='true'] {
+  background: var(--fg);
+  color: var(--bg);
+}
+#top h1 {
+  font-size: clamp(26px, 3.3vw, 38px);
+  letter-spacing: -0.025em;
+}
+#source-dialog {
+  padding: 22px;
+  width: min(490px, 92vw);
+  max-height: 80vh;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--popover-shadow);
+  font: 14px / 1.45 var(--sans);
+  color: var(--fg);
+  background: var(--panel);
+}
+#source-dialog::backdrop {
+  background: rgb(10 16 25 / 35%);
+}
+#source-title {
+  margin: 0;
+  font: 24px var(--serif);
+}
+#source-summary {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 20px;
+}
+#source-summary dt {
+  color: var(--fg-muted);
+}
+#source-summary dd,
+#source-row {
+  font:
+    13px / 1.5 ui-monospace,
+    monospace;
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#source-row {
+  margin-top: 12px;
+}
+#source-dialog summary {
+  cursor: pointer;
+}
+[data-inspecting] [data-inspectable] {
+  text-decoration: underline dotted var(--series-1) 2px;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+[data-inspecting] [data-inspectable]:is(:hover, :focus-visible) {
+  outline: 2px solid var(--series-1);
+  outline-offset: 2px;
+}
+.hd-note:empty,
+.hd-mnote:has(> p:only-child:empty),
+.hd-sub[data-text]:empty {
+  display: none;
+}
+@media print {
+  #inspect,
+  #inspect-hint,
+  #source-dialog {
+    display: none;
+  }
+}

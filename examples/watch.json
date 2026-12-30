@@ -1,0 +1,31 @@
+{
+  "provider": "watch",
+  "units": {
+    "duration": "min",
+    "hrv": "ms",
+    "pulse": "bpm"
+  },
+  "days": [
+    {
+      "id": "w-13",
+      "date": "2024-02-13",
+      "sleep_minutes": 403,
+      "hrv_ms": 57,
+      "low_bpm": 55
+    },
+    {
+      "id": "w-14",
+      "date": "2024-02-14",
+      "sleep_minutes": 404,
+      "hrv_ms": 58,
+      "low_bpm": 55
+    },
+    {
+      "id": "w-15",
+      "date": "2024-02-15",
+      "sleep_minutes": 405,
+      "hrv_ms": 59,
+      "low_bpm": 55
+    }
+  ]
+}

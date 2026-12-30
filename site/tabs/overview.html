@@ -1,0 +1,257 @@
+<section id="ov-now" aria-label="Current review"></section>
+<h2 class="detail-title">Explore the full record</h2>
+<details class="review-fold">
+  <summary>Outcomes, body composition and nutrition</summary>
+  <section id="ov-outcomes" class="hd-sec">
+    <h2>Outcomes in the standard windows</h2>
+    <p class="hd-lede" data-text="overview.ov-outcomes.lede"></p>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Measure</th>
+            <th class="hd-r">Latest 4 weeks</th>
+            <th class="hd-r">12 weeks before</th>
+            <th class="hd-r">A year earlier</th>
+            <th class="hd-r hd-lo" data-text="phase.now.long"></th>
+            <th class="hd-r hd-lo" data-text="phase.before.title"></th>
+            <th>vs a year earlier</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_measures"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ov-muscle" class="hd-sec">
+    <h2>Muscle growth and body composition</h2>
+    <p class="hd-sub">
+      Reported values conflict. <a href="#scan-conflicts">Compare both records</a>. Normalized values and fitted trends
+      are illustrative.
+    </p>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Lean mass (lb)</th>
+            <th class="hd-r">Trend now</th>
+            <th class="hd-r">12 months</th>
+            <th class="hd-r">Trend peak</th>
+            <th class="hd-r hd-lo">Best scan, normalized</th>
+            <th class="hd-r hd-lo">Best scan, as reported</th>
+            <th class="hd-r">Latest scan, reported / normalized</th>
+            <th class="hd-r hd-lo">Scan noise</th>
+            <th>Verdict</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_lean"></tbody>
+      </table>
+    </div>
+    <div class="hd-card" style="margin-top: var(--gap-md)">
+      <h3>Key lifts: best estimated one-rep max (lb)</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Lift</th>
+              <th class="hd-r">Latest 12 weeks</th>
+              <th class="hd-r">Same weeks a year earlier</th>
+              <th class="hd-r">Best</th>
+              <th class="hd-r">Of best</th>
+              <th>vs a year earlier</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_ov_lifts"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="ov-nutrition" class="hd-sec">
+    <h2>Nutrition against your goals</h2>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Nutrient</th>
+            <th class="hd-r">Latest 4 weeks</th>
+            <th class="hd-lo">Target</th>
+            <th>Daily source</th>
+            <th>Status</th>
+            <th class="hd-lo">Note</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_goals"></tbody>
+      </table>
+    </div>
+    <p class="hd-mini" data-text="overview.ov-nutrition.mini"></p>
+  </section>
+</details>
+<details class="review-fold">
+  <summary>Weekly routines and follow-up calendar</summary>
+  <p>
+    Illustrative schedules. Weekly routines use the last four home weeks. Travel may be excluded and the final week ends
+    on Saturday, December 17. They are separate from the rolling 28 days above.
+  </p>
+  <section id="ov-protocols" class="hd-sec">
+    <h2>Protocols</h2>
+    <p class="hd-lede" data-text="overview.ov-protocols.lede"></p>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot pk-ok"></i>
+        On track that week, on its 4-week average
+      </span>
+      <span>
+        <i class="hd-dot pk-bad"></i>
+        Off track
+      </span>
+      <span>
+        <i class="hd-dot pk-away"></i>
+        Away 4+ days, skipped
+      </span>
+      <span>
+        <i class="hd-dot pk-nod"></i>
+        Not enough data
+      </span>
+      <span>Hover a square for the week</span>
+    </div>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Protocol, why it matters, data limits</th>
+            <th class="hd-lo">Target</th>
+            <th class="hd-r">4-week average now</th>
+            <th class="hd-r">12 weeks before: home weeks on track</th>
+            <th class="hd-r hd-lo" data-text="phase.now.from"></th>
+            <th>Last 26 weeks</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_protocols"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ov-followup" class="hd-sec">
+    <h2>Clinical follow-up</h2>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Test and why</th>
+            <th>Result</th>
+            <th>Due</th>
+            <th>Status</th>
+            <th class="hd-lo">Note</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_followup"></tbody>
+      </table>
+    </div>
+  </section>
+</details>
+<details class="review-fold">
+  <summary>Longer trends and example benchmarks</summary>
+  <p>Illustrative comparisons and fitted trends are excluded from the review above.</p>
+  <section id="trends" class="hd-sec">
+    <h2>Trends</h2>
+    <p class="hd-sub">
+      Illustrative monthly series. The last month covers December 1–17. Partial months and model fits should be compared
+      cautiously.
+    </p>
+    <div class="hd-scroll">
+      <table class="hd-table hd-trends">
+        <thead>
+          <tr>
+            <th>Measure</th>
+            <th class="hd-r">Month to date</th>
+            <th class="hd-r hd-lo">3 mo ago</th>
+            <th class="hd-r hd-lo">6 mo ago</th>
+            <th class="hd-r">12 mo ago</th>
+            <th class="hd-r hd-lo" data-text="phase.now.average"></th>
+            <th class="hd-lo">24 months</th>
+            <th>vs a year ago</th>
+          </tr>
+        </thead>
+        <tbody data-draw="ex_trends"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="ov-cohort" class="hd-sec">
+    <h2 data-text="overview.cohort.title"></h2>
+    <p class="hd-lede" data-text="overview.ov-cohort.lede"></p>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Measure</th>
+            <th class="hd-r">You</th>
+            <th class="hd-lo">Compared with</th>
+            <th>Where you sit</th>
+            <th>Read</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_cohort"></tbody>
+      </table>
+    </div>
+    <h3>Observations</h3>
+    <ul class="hd-fnotes" data-draw="cohort_obs"></ul>
+    <details class="hd-card" style="margin-top: var(--gap-md)">
+      <summary>Caveats and sources</summary>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Measure</th>
+              <th>Caveat</th>
+              <th class="hd-lo">Source</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_cohort_src"></tbody>
+        </table>
+      </div>
+    </details>
+  </section>
+</details>
+<details class="review-fold">
+  <summary>Source dates and definitions</summary>
+  <section id="freshness" class="hd-sec hd-sec-tight" aria-label="Data freshness">
+    <div class="hd-chips" data-draw="freshness"></div>
+  </section>
+
+  <section id="ov-defs" class="hd-sec">
+    <h2>What success means, and the data behind it</h2>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Goal</th>
+            <th>Definition</th>
+            <th class="hd-lo">Basis</th>
+            <th class="hd-lo">Note</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_ov_defs"></tbody>
+      </table>
+    </div>
+    <div class="hd-card" style="margin-top: var(--gap-md)">
+      <h3>Sources at the refresh and today</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th class="hd-r">Covers through</th>
+              <th class="hd-r">Age at refresh</th>
+              <th>At refresh</th>
+              <th>Today</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_ov_sources"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</details>

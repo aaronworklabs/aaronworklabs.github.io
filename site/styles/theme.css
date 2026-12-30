@@ -1,0 +1,72 @@
+/* Colors, type and spacing. page.css uses only these names. */
+:root {
+  color-scheme: light dark;
+
+  --sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --serif: ui-serif, 'New York', Georgia, 'Times New Roman', serif;
+  --size-caption: 12px;
+  --size-body: 14px;
+  --size-heading: 15px;
+  --size-title: 22px;
+  --weight-medium: 500;
+
+  --gap-xs: 8px;
+  --gap-sm: 12px;
+  --gap-md: 16px;
+  --gap-lg: 28px;
+  --gap-xl: 40px;
+  --pad-sm: 8px;
+  --pad-md: 12px;
+  --pad-lg: 16px;
+  --radius: 8px;
+
+  --bg: light-dark(#f9f9f9, #0b0b0b);
+  --panel: light-dark(#fff, #1f1f1f);
+  --fg: light-dark(rgb(0 0 0 / 90%), rgb(255 255 255 / 93%));
+  --fg-muted: light-dark(rgb(0 0 0 / 60%), rgb(255 255 255 / 57%));
+  --line: light-dark(rgb(0 0 0 / 8%), rgb(255 255 255 / 4%));
+  --popover: light-dark(#fff, #303030);
+  --popover-shadow: 0 8px 24px rgb(0 0 0 / 12%), 0 2px 6px rgb(0 0 0 / 8%);
+
+  --ok: light-dark(#006c10, #53c556);
+  --warn: light-dark(#895902, #e49c06);
+  --bad: light-dark(#a42528, #f49090);
+
+  --chart-muted: light-dark(#c2c2c2, #5e5e5e);
+  --chart-reference: light-dark(#878787, #959595);
+  --chart-axis: light-dark(#c2c2c2, #383838);
+  --chart-grid: light-dark(rgb(11 11 11 / 10%), rgb(255 255 255 / 10%));
+  --series-1: light-dark(#257de0, #338ced);
+  --series-2: light-dark(#f47230, #e76624);
+  --series-3: light-dark(#00b894, #00a888);
+  --series-4: light-dark(#f2a600, #d28e05);
+  --series-5: light-dark(#ee7fac, #e24d8b);
+  --series-6: light-dark(#008a17, #0aac23);
+  --series-7: light-dark(#6a4ce2, #9887ef);
+  --series-8: light-dark(#ec4647, #eb6263);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+}
+
+#dash-root {
+  padding: clamp(12px, 4%, 24px);
+  color: var(--fg);
+  font: var(--size-body) / 1.45 var(--sans);
+}
+
+.dash-select {
+  appearance: none;
+  padding: 5px 28px 5px 10px;
+  color: inherit;
+  font: inherit;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}

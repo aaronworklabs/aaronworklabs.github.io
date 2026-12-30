@@ -1,0 +1,21 @@
+{
+  "name": "health-dashboard-demo",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test \"test/*.test.mjs\"",
+    "test:unit": "node --test test/build.test.mjs test/charts.test.mjs test/data.test.mjs test/metrics.test.mjs test/profiles.test.mjs test/quality.test.mjs \"test/ask-*.test.mjs\"",
+    "check": "node tools/check.mjs",
+    "prove": "node tools/check.mjs --prove",
+    "test:browser": "node --test test/browser.test.mjs",
+    "preview:ask": "node tools/ask-preview.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}

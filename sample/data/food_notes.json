@@ -1,0 +1,6 @@
+[
+  {"rank":1,"kind":"history","text":"The full log agrees with the recent months on [[food_effects.n|id=hm_drinks_hrv_ln|0]] nights."},
+  {"rank":2,"kind":"none","text":"No clear next-night effect of sodium."},
+  {"rank":3,"kind":"none","text":"Too few late dinners to model."},
+  {"rank":4,"kind":"tag","text":"Nights after a tagged drink moved HRV by [[food_effects.effect|id=tag_alcohol_tag_hrv_ln|+1]]%."}
+]

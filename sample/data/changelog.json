@@ -1,0 +1,7 @@
+[
+  {"date":"2011-12-18","figure":"HRV, last 28 days","old":"51.1 ms","new":"56.7 ms","note":null},
+  {"date":"2011-12-18","figure":"Saturated fat, last 28 days","old":"25.1 g","new":"26.8 g","note":null},
+  {"date":"2011-12-18","figure":"Protocols off track","old":"3","new":"2","note":"One more protocol counted"},
+  {"date":"2011-12-18","figure":"Lean mass (latest scan)","old":"135.7 lb","new":"135.7 lb","note":"unchanged"},
+  {"date":"2011-10-23","figure":"Sleep, last 28 days","old":null,"new":"428 min","note":"initial build"}
+]

@@ -1,0 +1,297 @@
+<section id="activity" class="hd-sec">
+  <h2>Activity</h2>
+  <div class="hd-banner" data-draw="stale_banner" data-k="Apple Watch">—</div>
+  <div class="hd-tiles">
+    <div class="hd-tile">
+      <div class="hd-tile-l">Steps (Watch), last 28 days</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=steps" data-format="0">—</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=steps" data-format="+0">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=steps" data-format="±0">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="steps">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Active energy</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=active_kcal" data-format="0">—</span>
+        <span class="hd-u">kcal</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=active_kcal" data-format="+0">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=active_kcal" data-format="±0">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="active_kcal">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Exercise minutes (Apple), last 28 days</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=exercise_min" data-format="hm">
+          —
+        </span>
+        <span class="hd-u">a day</span>
+      </div>
+      <div class="hd-tile-d">
+        about
+        <span data-draw="ac_exwk">—</span>
+        a week ·
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=exercise_min" data-format="+hm">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=exercise_min" data-format="±hm">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="exercise_min">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Walking HR</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=walk_hr" data-format="1">—</span>
+        <span class="hd-u">bpm</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=walk_hr" data-format="+1">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=walk_hr" data-format="±1">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="walk_hr">—</div>
+    </div>
+  </div>
+  <div class="hd-controls">
+    <label>
+      Range
+      <select class="dash-select" id="rng-activity" aria-label="Activity range">
+        <option value="120">120 days</option>
+        <option value="365">1 year</option>
+        <option value="0" selected data-text="activity.range.all"></option>
+      </select>
+    </label>
+    <span>Ranges end at the source's last day. Past a year, dots are weekly means.</span>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="ac-steps">
+      <h3>Steps against the target</h3>
+      <div class="hd-chart" data-draw="ch_steps"></div>
+    </div>
+    <div class="hd-card" id="ac-kcal">
+      <h3>Active energy</h3>
+      <div class="hd-chart" data-draw="ch_kcal"></div>
+    </div>
+    <div class="hd-card" id="ac-ex">
+      <h3>Exercise minutes a day (Apple Exercise ring)</h3>
+      <div class="hd-chart" data-draw="ch_ex"></div>
+    </div>
+    <div class="hd-card" id="ac-vo2">
+      <h3>VO2max estimate</h3>
+      <div class="hd-chart" data-draw="ch_vo2"></div>
+    </div>
+    <div class="hd-card" id="ac-walk">
+      <h3>Walking heart rate</h3>
+      <div class="hd-chart" data-draw="ch_walk"></div>
+    </div>
+    <div class="hd-card" id="ac-day">
+      <h3>Time in daylight a day (Watch light sensor)</h3>
+      <div class="hd-chart" data-draw="ch_day"></div>
+    </div>
+  </div>
+</section>
+<section id="hrr" class="hd-sec">
+  <h2>Heart rate recovery</h2>
+  <p class="hd-lede">Each dot is a recorded session. The period summaries and fitted trends are illustrative. Workout type, intensity and sensor placement may affect recovery readings.</p>
+  <div class="hd-tiles" data-draw="hr_tiles"></div>
+  <div class="hd-card" id="hr-trend">
+    <h3>Recovery between 4x4 intervals</h3>
+    <div class="hd-controls">
+      <label>
+        Intervals
+        <select class="dash-select" id="hr-ints" aria-label="Intervals">
+          <option value="all" selected data-text="activity.hrr.every"></option>
+          <option value="z5" data-text="activity.hrr.zone5-only"></option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i class="sw-1"></i>
+        2 minutes after the peak
+      </span>
+      <span>
+        <i class="sw-2"></i>
+        1 minute after the peak
+      </span>
+      <span>
+        <i class="hd-dot" style="background: var(--chart-muted)"></i>
+        Each session (open dots: 1 minute)
+      </span>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_hrr"></div>
+    <p class="hd-sub" data-draw="hr_z5note"></p>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="hr-quarter">
+      <h3>By quarter</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Quarter</th>
+              <th class="hd-r hd-lo">Sessions</th>
+              <th class="hd-r">1 min</th>
+              <th class="hd-r">2 min</th>
+              <th class="hd-r">Peak HR</th>
+              <th class="hd-r">Zone 5 only: 1 min</th>
+              <th class="hd-r">2 min</th>
+              <th class="hd-r hd-lo">Intervals</th>
+              <th class="hd-r hd-lo">Apple 1 min</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_hrr_q"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="hd-card" id="hr-apple">
+      <h3>Apple's 1-minute recovery after workouts</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot sw-1"></i>
+          After a run <span data-draw="hr_count" data-k="run"></span>
+        </span>
+        <span>
+          <i class="hd-dot sw-3"></i>
+          After a walk or hike <span data-draw="hr_count" data-k="walk"></span>
+        </span>
+        <span>
+          <i class="hd-dot" style="background: transparent; border: 1px solid var(--chart-muted)"></i>
+          Unmatched workout <span data-draw="hr_count" data-k="unmatched"></span>
+        </span>
+        <span>
+          <i class="sw-4"></i>
+          Median of the last 10
+        </span>
+      </div>
+      <div class="hd-chart" data-draw="ch_hrr_apple"></div>
+    </div>
+  </div>
+  <ul class="hd-fnotes" data-draw="notes" data-section="hrr"></ul>
+</section>
+<section id="zones" class="hd-sec">
+  <h2>Time in heart-rate zones</h2>
+  <div class="hd-tiles" data-draw="zn_tiles"></div>
+  <ul class="hd-fnotes" data-draw="notes" data-section="zones"></ul>
+  <div class="hd-card" id="zn-time">
+    <h3>Cardio minutes in each zone</h3>
+    <div class="hd-controls">
+      <label>
+        By
+        <select class="dash-select" id="zn-period" aria-label="Period">
+          <option value="week" selected>Week (last 52)</option>
+          <option value="month">Month (a week, on average)</option>
+          <option value="year">Year (a week, on average)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_zn"></div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="zn-share">
+      <h3>Easy share of cardio time, by month</h3>
+      <div class="hd-chart" data-draw="ch_zn_share"></div>
+    </div>
+    <div class="hd-card" id="zn-enough">
+      <h3>How much is enough: the research</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Goal</th>
+              <th>A week</th>
+              <th>Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Keep the fitness you have</td>
+              <td>2 sessions, intensity kept (the 4x4 counts)</td>
+              <td>Spiering 2021, review</td>
+            </tr>
+            <tr>
+              <td>Health minimum</td>
+              <td>150 min moderate or 75 min vigorous</td>
+              <td>US guidelines, 2018</td>
+            </tr>
+            <tr>
+              <td>Most of the longevity benefit</td>
+              <td>300-600 min moderate or 150-300 min vigorous; no clear gain past that</td>
+              <td>Lee 2022, 116,221 adults over 30 years</td>
+            </tr>
+            <tr>
+              <td>Raise VO2max</td>
+              <td>4x4 intervals; 3 a week for 8 weeks beat steady training</td>
+              <td>Helgerud 2007</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hd-lede" data-text="activity.zones.lede"></p>
+    </div>
+  </div>
+  <div class="hd-card" id="zn-phase" style="margin-top: var(--gap-md)">
+    <h3>A week, by year and life phase</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th class="hd-r">Cardio</th>
+            <th class="hd-r">Zone 2</th>
+            <th class="hd-r">Easy</th>
+            <th class="hd-r">Moderate</th>
+            <th class="hd-r">Hard</th>
+            <th class="hd-r hd-lo">Intervals</th>
+            <th class="hd-r">Guideline min</th>
+            <th class="hd-r hd-lo">Sport</th>
+            <th class="hd-r hd-lo">Walks</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_zn_phase"></tbody>
+      </table>
+    </div>
+  </div>
+  <details class="hd-edit">
+    <summary>8-week blocks against fitness markers</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>8 weeks from</th>
+            <th class="hd-r">Cardio</th>
+            <th class="hd-r">Easy</th>
+            <th class="hd-r">Zone 2</th>
+            <th class="hd-r">Hard</th>
+            <th class="hd-r hd-lo">Intervals</th>
+            <th class="hd-r">VO2max</th>
+            <th class="hd-r">Resting HR</th>
+            <th class="hd-r hd-lo">HRV</th>
+            <th class="hd-r hd-lo">Recovery 2 min</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_zn_blocks"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+<section id="pl-activity" class="hd-sec">
+  <h2>Activity habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="activity"></ol>
+</section>
+
+
+<details class="hd-card hd-method" id="notes-activity">
+  <summary>Notes on these numbers</summary>
+  <div class="hd-mgroup">
+    <h3>Heart rate recovery</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="hrr" data-method></ul>
+  </div>
+</details>

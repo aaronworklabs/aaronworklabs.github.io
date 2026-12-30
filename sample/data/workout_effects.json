@@ -1,0 +1,22 @@
+[
+  {"id":"wl_lift_sets10_hrv_ln","exposure":"lift_sets10","n":579,"outcome":"hrv_ln","outcome_label":"HRV","outcome_unit":"%","effect":-7.0704,"ci_lo":-11.5274,"ci_hi":-2.6135,"verdict":"clear"},
+  {"id":"wl_lift_sets10_lowest_hr","exposure":"lift_sets10","n":591,"outcome":"lowest_hr","outcome_label":"Lowest night HR","outcome_unit":"bpm","effect":-0.6523,"ci_lo":-1.1451,"ci_hi":-0.1594,"verdict":"clear"},
+  {"id":"wl_lift_sets10_total_min","exposure":"lift_sets10","n":574,"outcome":"total_min","outcome_label":"Total sleep","outcome_unit":"min","effect":-4.5317,"ci_lo":-13.5071,"ci_hi":4.4437,"verdict":"no clear effect"},
+  {"id":"wl_lift_sets10_deep_min","exposure":"lift_sets10","n":560,"outcome":"deep_min","outcome_label":"Deep sleep","outcome_unit":"min","effect":2.2039,"ci_lo":-2.2648,"ci_hi":6.6725,"verdict":"no clear effect"},
+  {"id":"wl_lift_sets10_readiness","exposure":"lift_sets10","n":564,"outcome":"readiness","outcome_label":"Readiness","outcome_unit":"pts","effect":-2.6641,"ci_lo":-4.3268,"ci_hi":-1.0014,"verdict":"clear"},
+  {"id":"wl_z2_30_hrv_ln","exposure":"z2_30","n":574,"outcome":"hrv_ln","outcome_label":"HRV","outcome_unit":"%","effect":-1.0151,"ci_lo":-5.3506,"ci_hi":3.3203,"verdict":"no clear effect"},
+  {"id":"wl_z2_30_lowest_hr","exposure":"z2_30","n":573,"outcome":"lowest_hr","outcome_label":"Lowest night HR","outcome_unit":"bpm","effect":-0.6998,"ci_lo":-1.5451,"ci_hi":0.1455,"verdict":"no clear effect"},
+  {"id":"wl_z2_30_total_min","exposure":"z2_30","n":600,"outcome":"total_min","outcome_label":"Total sleep","outcome_unit":"min","effect":-0.5158,"ci_lo":-8.8795,"ci_hi":7.8478,"verdict":"no clear effect"},
+  {"id":"wl_z2_30_deep_min","exposure":"z2_30","n":593,"outcome":"deep_min","outcome_label":"Deep sleep","outcome_unit":"min","effect":-2.4611,"ci_lo":-5.6331,"ci_hi":0.711,"verdict":"no clear effect"},
+  {"id":"wl_z2_30_readiness","exposure":"z2_30","n":583,"outcome":"readiness","outcome_label":"Readiness","outcome_unit":"pts","effect":-0.2078,"ci_lo":-1.0759,"ci_hi":0.6602,"verdict":"no clear effect"},
+  {"id":"wl_intervals_hrv_ln","exposure":"intervals","n":570,"outcome":"hrv_ln","outcome_label":"HRV","outcome_unit":"%","effect":4.507,"ci_lo":1.585,"ci_hi":7.429,"verdict":"clear"},
+  {"id":"wl_intervals_lowest_hr","exposure":"intervals","n":579,"outcome":"lowest_hr","outcome_label":"Lowest night HR","outcome_unit":"bpm","effect":-1.7401,"ci_lo":-2.1893,"ci_hi":-1.2909,"verdict":"clear"},
+  {"id":"wl_intervals_total_min","exposure":"intervals","n":564,"outcome":"total_min","outcome_label":"Total sleep","outcome_unit":"min","effect":4.0527,"ci_lo":-3.2513,"ci_hi":11.3566,"verdict":"no clear effect"},
+  {"id":"wl_intervals_deep_min","exposure":"intervals","n":589,"outcome":"deep_min","outcome_label":"Deep sleep","outcome_unit":"min","effect":1.7424,"ci_lo":-2.5529,"ci_hi":6.0377,"verdict":"no clear effect"},
+  {"id":"wl_intervals_readiness","exposure":"intervals","n":599,"outcome":"readiness","outcome_label":"Readiness","outcome_unit":"pts","effect":0.2256,"ci_lo":-0.924,"ci_hi":1.3753,"verdict":"no clear effect"},
+  {"id":"wl_walk_30_hrv_ln","exposure":"walk_30","n":592,"outcome":"hrv_ln","outcome_label":"HRV","outcome_unit":"%","effect":-2.3071,"ci_lo":-6.1366,"ci_hi":1.5224,"verdict":"no clear effect"},
+  {"id":"wl_walk_30_lowest_hr","exposure":"walk_30","n":598,"outcome":"lowest_hr","outcome_label":"Lowest night HR","outcome_unit":"bpm","effect":-1.5026,"ci_lo":-2.1584,"ci_hi":-0.8469,"verdict":"clear"},
+  {"id":"wl_walk_30_total_min","exposure":"walk_30","n":572,"outcome":"total_min","outcome_label":"Total sleep","outcome_unit":"min","effect":-1.8717,"ci_lo":-6.9065,"ci_hi":3.1632,"verdict":"no clear effect"},
+  {"id":"wl_walk_30_deep_min","exposure":"walk_30","n":600,"outcome":"deep_min","outcome_label":"Deep sleep","outcome_unit":"min","effect":2.3264,"ci_lo":-1.6777,"ci_hi":6.3304,"verdict":"no clear effect"},
+  {"id":"wl_walk_30_readiness","exposure":"walk_30","n":579,"outcome":"readiness","outcome_label":"Readiness","outcome_unit":"pts","effect":-2.6057,"ci_lo":-3.8754,"ci_hi":-1.336,"verdict":"clear"}
+]

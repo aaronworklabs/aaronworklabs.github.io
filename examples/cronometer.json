@@ -1,0 +1,292 @@
+{
+  "provider": "cronometer",
+  "units": {
+    "energy": "kcal",
+    "fat": "g",
+    "fiber": "g",
+    "sodium": "mg",
+    "protein": "g/kg"
+  },
+  "days": [
+    {
+      "id": "food-2",
+      "date": "2024-02-02",
+      "logged": true,
+      "energy": 2154,
+      "saturated_fat": 30,
+      "fiber": 27,
+      "sodium": 2462,
+      "protein_per_kg": 1.48
+    },
+    {
+      "id": "food-3",
+      "date": "2024-02-03",
+      "logged": true,
+      "energy": 2291,
+      "saturated_fat": 22,
+      "fiber": 38,
+      "sodium": 2703,
+      "protein_per_kg": 1.61
+    },
+    {
+      "id": "food-4",
+      "date": "2024-02-04",
+      "logged": true,
+      "energy": 2428,
+      "saturated_fat": 29,
+      "fiber": 32,
+      "sodium": 2944,
+      "protein_per_kg": 1.33
+    },
+    {
+      "id": "food-5",
+      "date": "2024-02-05",
+      "logged": true,
+      "energy": 1965,
+      "saturated_fat": 21,
+      "fiber": 26,
+      "sodium": 1985,
+      "protein_per_kg": 1.46
+    },
+    {
+      "id": "food-6",
+      "date": "2024-02-06",
+      "logged": true,
+      "energy": 2102,
+      "saturated_fat": 28,
+      "fiber": 37,
+      "sodium": 2226,
+      "protein_per_kg": 1.59
+    },
+    {
+      "id": "food-7",
+      "date": "2024-02-07",
+      "logged": true,
+      "energy": 2239,
+      "saturated_fat": 20,
+      "fiber": 31,
+      "sodium": 2467,
+      "protein_per_kg": 1.31
+    },
+    {
+      "id": "food-8",
+      "date": "2024-02-08",
+      "logged": true,
+      "energy": 2376,
+      "saturated_fat": 27,
+      "fiber": 25,
+      "sodium": 2708,
+      "protein_per_kg": 1.44
+    },
+    {
+      "id": "food-9",
+      "date": "2024-02-09",
+      "logged": true,
+      "energy": 1913,
+      "saturated_fat": 19,
+      "fiber": 36,
+      "sodium": 2949,
+      "protein_per_kg": 1.57
+    },
+    {
+      "id": "food-10",
+      "date": "2024-02-10",
+      "logged": true,
+      "energy": 2050,
+      "saturated_fat": 26,
+      "fiber": 30,
+      "sodium": 1990,
+      "protein_per_kg": 1.29
+    },
+    {
+      "id": "food-11",
+      "date": "2024-02-11",
+      "logged": true,
+      "energy": 2187,
+      "saturated_fat": 18,
+      "fiber": 24,
+      "sodium": 2231,
+      "protein_per_kg": 1.42
+    },
+    {
+      "id": "food-12",
+      "date": "2024-02-12",
+      "logged": true,
+      "energy": 2324,
+      "saturated_fat": 25,
+      "fiber": 35,
+      "sodium": 2472,
+      "protein_per_kg": 1.55
+    },
+    {
+      "id": "food-13",
+      "date": "2024-02-13",
+      "logged": true,
+      "energy": 2461,
+      "saturated_fat": 17,
+      "fiber": 29,
+      "sodium": 2713,
+      "protein_per_kg": 1.27
+    },
+    {
+      "id": "food-14",
+      "date": "2024-02-14",
+      "logged": true,
+      "energy": 1998,
+      "saturated_fat": 24,
+      "fiber": 23,
+      "sodium": 2954,
+      "protein_per_kg": 1.4
+    },
+    {
+      "id": "food-15",
+      "date": "2024-02-15",
+      "logged": true,
+      "energy": 2135,
+      "saturated_fat": 16,
+      "fiber": 34,
+      "sodium": 1995,
+      "protein_per_kg": 1.53
+    },
+    {
+      "id": "food-16",
+      "date": "2024-02-16",
+      "logged": true,
+      "energy": 2272,
+      "saturated_fat": 23,
+      "fiber": 28,
+      "sodium": 2236,
+      "protein_per_kg": 1.25
+    },
+    {
+      "id": "food-17",
+      "date": "2024-02-17",
+      "logged": true,
+      "energy": 2409,
+      "saturated_fat": 30,
+      "fiber": 22,
+      "sodium": 2477,
+      "protein_per_kg": 1.38
+    },
+    {
+      "id": "food-18",
+      "date": "2024-02-18",
+      "logged": true,
+      "energy": 1946,
+      "saturated_fat": 22,
+      "fiber": 33,
+      "sodium": 2718,
+      "protein_per_kg": 1.51
+    },
+    {
+      "id": "food-19",
+      "date": "2024-02-19",
+      "logged": true,
+      "energy": 2083,
+      "saturated_fat": 29,
+      "fiber": 27,
+      "sodium": 2959,
+      "protein_per_kg": 1.23
+    },
+    {
+      "id": "food-20",
+      "date": "2024-02-20",
+      "logged": true,
+      "energy": 2220,
+      "saturated_fat": 21,
+      "fiber": 38,
+      "sodium": 2000,
+      "protein_per_kg": 1.36
+    },
+    {
+      "id": "food-21",
+      "date": "2024-02-21",
+      "logged": true,
+      "energy": 2357,
+      "saturated_fat": 28,
+      "fiber": 32,
+      "sodium": 2241,
+      "protein_per_kg": 1.49
+    },
+    {
+      "id": "food-22",
+      "date": "2024-02-22",
+      "logged": true,
+      "energy": 1894,
+      "saturated_fat": 20,
+      "fiber": 26,
+      "sodium": 2482,
+      "protein_per_kg": 1.62
+    },
+    {
+      "id": "food-23",
+      "date": "2024-02-23",
+      "logged": true,
+      "energy": 2031,
+      "saturated_fat": 27,
+      "fiber": 37,
+      "sodium": 2723,
+      "protein_per_kg": 1.34
+    },
+    {
+      "id": "food-24",
+      "date": "2024-02-24",
+      "logged": true,
+      "energy": 2168,
+      "saturated_fat": 19,
+      "fiber": 31,
+      "sodium": 2964,
+      "protein_per_kg": 1.47
+    },
+    {
+      "id": "food-25",
+      "date": "2024-02-25",
+      "logged": true,
+      "energy": 2305,
+      "saturated_fat": 26,
+      "fiber": 25,
+      "sodium": 2005,
+      "protein_per_kg": 1.6
+    },
+    {
+      "id": "food-26",
+      "date": "2024-02-26",
+      "logged": true,
+      "energy": 2442,
+      "saturated_fat": 18,
+      "fiber": 36,
+      "sodium": 2246,
+      "protein_per_kg": 1.32
+    },
+    {
+      "id": "food-27",
+      "date": "2024-02-27",
+      "logged": true,
+      "energy": 1979,
+      "saturated_fat": 25,
+      "fiber": 30,
+      "sodium": 2487,
+      "protein_per_kg": 1.45
+    },
+    {
+      "id": "food-28",
+      "date": "2024-02-28",
+      "logged": true,
+      "energy": 2116,
+      "saturated_fat": 17,
+      "fiber": 24,
+      "sodium": 2728,
+      "protein_per_kg": 1.58
+    },
+    {
+      "id": "food-29",
+      "date": "2024-02-29",
+      "logged": true,
+      "energy": 2253,
+      "saturated_fat": 24,
+      "fiber": 35,
+      "sodium": 2969,
+      "protein_per_kg": 1.3
+    }
+  ]
+}

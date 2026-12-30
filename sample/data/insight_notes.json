@@ -1,0 +1,22 @@
+[
+  {"section":"workouts","method":false,"rank":1,"text":"Lifting takes [[workout_summary.lift_min_wk|id=phase_now_all|hm]] a week this season.","lead":null},
+  {"section":"workouts","method":true,"rank":2,"text":"Density is pounds lifted per minute of a session.","lead":null},
+  {"section":"cuts","method":false,"rank":1,"text":"[[training_cuts.per_wk_sets|period=2011-01-01&period_type=phase|1]] working sets a week this season.","lead":null},
+  {"section":"cuts","method":true,"rank":2,"text":"A session counts as lower body when most sets are leg sets.","lead":null},
+  {"section":"timing","method":false,"rank":1,"text":"Each hour later to bed changes sleep by [[timing_effects.effect|id=tm_bed_h_total_min|+0]] min.","lead":null},
+  {"section":"timing","method":true,"rank":2,"text":"One model holds all the clock times at once.","lead":null},
+  {"section":"temp","method":false,"rank":1,"text":"The bedroom runs between 68 and 75 °F.","lead":null},
+  {"section":"temp","method":true,"rank":2,"text":"Nights are matched to the ring by date.","lead":null},
+  {"section":"hrr","method":false,"rank":1,"text":"Recovery at the same peak changes by [[hrr_summary.slope|id=trend_hrr120|+1]] bpm a year.","lead":null},
+  {"section":"hrr","method":true,"rank":2,"text":"The peak is the highest beat in each interval.","lead":null},
+  {"section":"sauna","method":false,"rank":1,"text":"[[sauna_summary.per_week|id=y_2011|1]] sessions a week in 2011.","lead":null},
+  {"section":"sauna","method":true,"rank":2,"text":"Sessions come from the ring tags.","lead":null},
+  {"section":"alcohol","method":false,"rank":1,"text":"[[alcohol_summary.per_week|id=ph_now|1]] drinks a week this season.","lead":null},
+  {"section":"alcohol","method":true,"rank":2,"text":"One drink is 14 g of alcohol.","lead":null},
+  {"section":"zones","method":false,"rank":1,"text":"Easy minutes make up [[zones_summary.easy_pct|id=ph_now|0]]% of cardio.","lead":null},
+  {"section":"zones","method":true,"rank":2,"text":"Easy means below zone 3.","lead":null},
+  {"section":"levers","method":false,"rank":1,"text":"An earlier bedtime helps most, [[levers.effect|id=lv_bed_earlier_total_min|+0]] min of sleep.","lead":null},
+  {"section":"levers","method":true,"rank":2,"text":"Every estimate comes from one model of the next night.","lead":null},
+  {"section":"fat","method":false,"rank":1,"text":"Saturated fat is [[nutrient_sources.sfa_g|id=sum_l4w|1]] g a day over the latest 4 weeks.","lead":"In the sample"},
+  {"section":"fat","method":true,"rank":2,"text":"Grams that a label leaves out count as unsplit.","lead":null}
+]

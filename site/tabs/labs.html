@@ -1,0 +1,108 @@
+<section id="labs" class="hd-sec">
+  <h2>Labs</h2>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="label">Marker</th>
+          <th data-field="group">Group</th>
+          <th data-field="latest" class="hd-r">Latest</th>
+          <th data-field="units">Units</th>
+          <th data-field="latest_date">Date</th>
+          <th data-field="previous" class="hd-r">Previous</th>
+          <th data-field="change_pct" class="hd-r">Change %</th>
+          <th data-field="rcv_pct" class="hd-r">RCV %</th>
+          <th data-field="status_label">Status</th>
+          <th>Trend</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_labs"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Full panel</h3>
+  <div class="hd-controls">
+    <label>
+      Category
+      <select class="dash-select" id="lab-cat" data-draw="lab_cats" aria-label="Category"></select>
+    </label>
+    <span>Latest result per biomarker.</span>
+  </div>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="biomarker">Biomarker</th>
+          <th data-field="category">Category</th>
+          <th data-field="value_text" class="hd-r">Result</th>
+          <th data-field="units">Units</th>
+          <th data-field="range">Range</th>
+          <th data-field="date">Date</th>
+          <th data-field="status_label">Status</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_panel"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="lab-windows" class="hd-sec">
+  <h2>What came before each draw</h2>
+  <h3>Before each blood draw (90 days)</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="draw_date">Draw</th>
+          <th data-field="apob" class="hd-r">ApoB</th>
+          <th data-field="ldl_c" class="hd-r">LDL-C</th>
+          <th data-field="tg" class="hd-r">TG</th>
+          <th data-field="hs_crp" class="hd-r">hs-CRP</th>
+          <th data-field="hba1c" class="hd-r">HbA1c</th>
+          <th data-field="insulin" class="hd-r">Insulin</th>
+          <th data-field="alt" class="hd-r">ALT</th>
+          <th data-field="ggt" class="hd-r">GGT</th>
+          <th data-field="satfat_g" class="hd-r">Sat fat g</th>
+          <th data-field="fiber_g" class="hd-r">Fiber g</th>
+          <th data-field="carbs_g" class="hd-r">Carbs g</th>
+          <th data-field="sugars_g" class="hd-r">Sugars g</th>
+          <th data-field="alcohol_g" class="hd-r">Alcohol g</th>
+          <th data-field="kcal" class="hd-r">kcal</th>
+          <th data-field="protein_g" class="hd-r">Protein g</th>
+          <th data-field="last_food_h" class="hd-r">Last food</th>
+          <th data-field="steps" class="hd-r">Steps</th>
+          <th data-field="sets_wk" class="hd-r">Sets/wk</th>
+          <th data-field="weight_trend" class="hd-r">Weight</th>
+          <th data-field="sleep_hm" class="hd-r">Sleep</th>
+          <th data-field="sauna_wk" class="hd-r">Sauna/wk</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_windows_labs"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Diet before the last two blood draws</h3>
+  <div class="hd-grid2">
+    <div class="hd-card" id="fe-draws">
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th data-field="label">Factor</th>
+              <th data-field="prev" class="hd-r">Before previous</th>
+              <th data-field="last" class="hd-r">Before latest</th>
+              <th data-field="change" class="hd-r">Change</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_draw_diff"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="hd-card" id="fe-labs">
+      <h3>Latest-draw labs beyond their RCV</h3>
+      <ul class="hd-check" data-draw="dd_labs"></ul>
+    </div>
+  </div>
+</section>
+<section id="pl-labs" class="hd-sec">
+  <h2>Lab habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="labs"></ol>
+</section>

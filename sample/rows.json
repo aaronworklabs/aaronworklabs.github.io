@@ -1,0 +1,188 @@
+{
+  "protocols": [
+    {
+      "id": "zone2",
+      "area": "Zone 2",
+      "target": "3 sessions a week",
+      "threshold": 3,
+      "status": "active"
+    },
+    {
+      "id": "norwegian",
+      "area": "Norwegian 4x4",
+      "target": "1 session a week",
+      "threshold": 1,
+      "status": "active"
+    },
+    {
+      "id": "upper",
+      "area": "Upper-body lifting",
+      "target": "1 session a week",
+      "threshold": 1,
+      "status": "active"
+    },
+    {
+      "id": "lower",
+      "area": "Lower-body lifting",
+      "target": "2 sessions a week",
+      "threshold": 2,
+      "status": "active"
+    },
+    {
+      "id": "bedtime",
+      "area": "Bedtime",
+      "target": "In bed by 11:30 PM on 4 or more nights a week",
+      "threshold": 4,
+      "status": "active"
+    },
+    {
+      "id": "steps",
+      "area": "Steps",
+      "target": ">= 8,000 a day (weekly mean)",
+      "threshold": 8000,
+      "status": "active"
+    },
+    {
+      "id": "sauna",
+      "area": "Sauna",
+      "target": "2 sessions a week",
+      "threshold": 2,
+      "status": "active"
+    },
+    {
+      "id": "satfat",
+      "area": "Saturated fat",
+      "target": "< 25 g a day (weekly mean)",
+      "threshold": 25,
+      "status": "active"
+    },
+    {
+      "id": "fiber",
+      "area": "Fiber",
+      "target": ">= 28 g a day (weekly mean)",
+      "threshold": 28,
+      "status": "active"
+    },
+    {
+      "id": "protein",
+      "area": "Protein",
+      "target": ">= 1.6 g/kg a day",
+      "threshold": 1.6,
+      "status": "active"
+    },
+    {
+      "id": "legs",
+      "area": "Legs",
+      "target": ">= 8 leg sets a week",
+      "threshold": 8,
+      "status": "active"
+    },
+    {
+      "id": "arms",
+      "area": "Arms",
+      "target": ">= 9 arm sets a week",
+      "threshold": 9,
+      "status": "active"
+    },
+    {
+      "id": "training_volume",
+      "area": "Training volume",
+      "target": ">= 30 working sets a week",
+      "threshold": 30,
+      "status": "active",
+      "min_sessions": 2
+    },
+    {
+      "id": "cardio",
+      "area": "Cardio",
+      "target": ">= 90 easy minutes a week",
+      "threshold": 90,
+      "status": "paused"
+    },
+    {
+      "id": "lift_progression",
+      "area": "Lift progression",
+      "target": "No key lift stuck for 3 sessions",
+      "threshold": 1,
+      "status": "active"
+    }
+  ],
+  "retests": [
+    {
+      "id": "next_draw",
+      "test": "Next blood draw",
+      "reason": "one draw every six months.",
+      "due_date": "2011-12-28",
+      "status": "scheduled",
+      "result": null,
+      "note": "Fast for 12 hours.",
+      "marker": "Apolipoprotein B (ApoB)"
+    },
+    {
+      "id": "next_scan",
+      "test": "Next body scan",
+      "reason": "see whether lean mass is holding.",
+      "due_date": "2011-12-30",
+      "status": "proposed",
+      "result": null,
+      "note": "Same machine, morning.",
+      "marker": null
+    },
+    {
+      "id": "grip",
+      "test": "Grip strength",
+      "reason": "a second measure of strength.",
+      "due_date": "2011-10-12",
+      "status": "completed",
+      "result": "In range",
+      "note": null,
+      "marker": null
+    },
+    {
+      "id": "hearing",
+      "test": "Hearing test",
+      "reason": "offered free at the fair.",
+      "due_date": "2011-11-30",
+      "status": "proposed",
+      "result": null,
+      "note": "Bring the old one.",
+      "marker": null
+    },
+    {
+      "id": "old_test",
+      "test": "An older test",
+      "reason": "replaced by a better one.",
+      "due_date": null,
+      "status": "superseded",
+      "result": null,
+      "note": null,
+      "marker": null
+    }
+  ],
+  "dexa_checklist": [
+    {
+      "id": "c1",
+      "order": 1,
+      "item": "Same machine as last time",
+      "done": true
+    },
+    {
+      "id": "c2",
+      "order": 2,
+      "item": "Morning, before food",
+      "done": true
+    },
+    {
+      "id": "c3",
+      "order": 3,
+      "item": "No hard session in the two days before",
+      "done": false
+    },
+    {
+      "id": "c4",
+      "order": 4,
+      "item": "Food logged for the last two weeks",
+      "done": false
+    }
+  ]
+}

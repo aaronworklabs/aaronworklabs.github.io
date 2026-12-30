@@ -1,0 +1,651 @@
+<section id="nutrition" class="hd-sec">
+  <h2>Nutrition</h2>
+  <div class="hd-banner" data-draw="nu_banner">—</div>
+  <div class="hd-tiles">
+    <div class="hd-tile">
+      <div class="hd-tile-l">Energy, last 28 days</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=kcal" data-format="0">—</span>
+        <span class="hd-u">kcal</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="kcal">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Protein</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="evidence" data-field="mean" data-where="id=protein_kg" data-format="2">—</span>
+        <span class="hd-u">g/kg</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="protein_kg">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Saturated fat</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=satfat" data-format="1">—</span>
+        <span class="hd-u">g</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="satfat">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Fiber</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=fiber" data-format="1">—</span>
+        <span class="hd-u">g</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="fiber">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Alcohol</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=alcohol" data-format="1">—</span>
+        <span class="hd-u">g</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="alcohol">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Sodium</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=sodium" data-format="0">—</span>
+        <span class="hd-u">mg</span>
+      </div>
+      <div class="hd-tile-d" data-draw="nu_status" data-k="sodium">—</div>
+    </div>
+  </div>
+  <div class="hd-controls">
+    <label>
+      Range
+      <select class="dash-select" id="rng-nutrition" aria-label="Nutrition range">
+        <option value="120">120 days</option>
+        <option value="365">1 year</option>
+        <option value="1095">3 years</option>
+        <option value="0" selected>All available history</option>
+      </select>
+    </label>
+    <span>Logged days only; ranges end at the last logged day. After 400 days, dots are weekly means.</span>
+  </div>
+  <div class="hd-card" id="nu-history">
+    <div class="hd-grid2">
+      <div id="nu-kcal">
+        <h3>Energy</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="kcal"></div>
+      </div>
+      <div id="nu-prot">
+        <h3>Protein, g/kg</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="protein_g_kg"></div>
+      </div>
+      <div id="nu-sat">
+        <h3>Saturated fat, g</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="satfat_g"></div>
+      </div>
+      <div id="nu-fib">
+        <h3>Fiber, g</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="fiber_g"></div>
+      </div>
+      <div id="nu-alc">
+        <h3>Alcohol, g</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="alcohol_g"></div>
+      </div>
+      <div id="nu-sod">
+        <h3>Sodium, mg</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="sodium_mg"></div>
+      </div>
+      <div id="nu-last">
+        <h3>Last food of the day</h3>
+        <div class="hd-chart" data-draw="ch_nu" data-f="last_food_h"></div>
+      </div>
+      <div id="nu-log">
+        <h3>Logging completeness by week</h3>
+        <div class="hd-controls">
+          <label>
+            Year
+            <select class="dash-select" id="nu-year" data-draw="nu_years" aria-label="Year"></select>
+          </label>
+        </div>
+        <div class="hd-chart" data-draw="ch_nu_log"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="food" class="hd-sec">
+  <h2>Food and next-night recovery</h2>
+  <p class="hd-lede">Illustrative model estimates. Bedtime, training and meals often vary together. The supplied models cannot establish which of them explains the difference.</p>
+  <div class="hd-grid2">
+    <div class="hd-card" id="fe-forest">
+      <h3>Food factors and same-night outcomes</h3>
+      <div class="hd-controls">
+        <label>
+          Outcome that night
+          <select class="dash-select" id="fe-outcome" aria-label="Outcome">
+            <option value="hrv_ln" selected>HRV (% vs your typical night)</option>
+            <option value="lowest_hr">Lowest heart rate (bpm)</option>
+            <option value="readiness">Readiness next morning (points)</option>
+            <option value="total_min">Total sleep (min)</option>
+            <option value="deep_min">Deep sleep (min)</option>
+            <option value="rem_min">REM sleep (min)</option>
+            <option value="efficiency_pct">Sleep efficiency (points)</option>
+            <option value="recovery">Recovery score (SD)</option>
+            <option value="sleep">Sleep score (SD)</option>
+          </select>
+        </label>
+      </div>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot" style="background: var(--chart-reference)"></i>
+          Clear (survives the multiple-test correction)
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--panel); box-shadow: inset 0 0 0 2px var(--chart-reference)"></i>
+          Suggestive
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--chart-muted)"></i>
+          Not clear
+        </span>
+        <span>Line: 95% range</span>
+        <span>n: nights behind each row</span>
+      </div>
+      <p class="hd-sub">Each interval comes from a model that adjusts for other recorded factors. Unrecorded differences may remain.</p>
+      <div class="hd-chart" data-draw="ch_fe_forest"></div>
+    </div>
+    <div class="hd-card" id="fe-contrast">
+      <h3>Plain comparisons, same nights</h3>
+      <div class="hd-legend">
+        <span>Each cell: the difference, with its 95% range under it</span>
+        <span>
+          <b>Bold:</b>
+          the range excludes zero
+        </span>
+        <span>Hover a cell for the read</span>
+      </div>
+      <p class="hd-sub" data-text="food.food.sub-2"></p>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Comparison</th>
+              <th class="hd-r">Nights, with vs without</th>
+              <th class="hd-r">HRV (%)</th>
+              <th class="hd-r">Lowest HR (bpm)</th>
+              <th class="hd-r">Total sleep (min)</th>
+              <th class="hd-r">Deep sleep (min)</th>
+              <th class="hd-r hd-lo">Efficiency (points)</th>
+              <th class="hd-r">Readiness (points)</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_fe_contrast"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <details class="hd-card" style="margin-top: var(--gap-md)" id="fe-all">
+    <summary>Every model estimate: full history, Cronometer nights and Oura alcohol tags</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th data-field="kind">Nights</th>
+            <th data-field="exposure_label">Factor</th>
+            <th data-field="unit_label">Unit</th>
+            <th data-field="outcome_label">Outcome</th>
+            <th data-field="effect" class="hd-r">Effect</th>
+            <th data-field="ci_lo" class="hd-r">95% low</th>
+            <th data-field="ci_hi" class="hd-r">95% high</th>
+            <th data-field="p" class="hd-r">p</th>
+            <th data-field="q" class="hd-r">q</th>
+            <th data-field="n" class="hd-r">Nights</th>
+            <th data-field="verdict">Read</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_fe_model"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<p class="hd-xlink" id="fd-xlink">See <a href="#lean-drivers">body composition</a> and <a href="#la-energy">calories and protein</a>.</p>
+<section id="food-items" class="hd-sec">
+  <h2>Specific foods and meal timing</h2>
+  <p class="hd-lede">Illustrative associations from supplied models. Foods eaten together may be difficult to distinguish.</p>
+  <div class="fi-cards" data-draw="fi_notes"></div>
+  <div class="hd-card" id="fi-chart" style="margin-top: var(--gap-md)">
+    <div class="hd-controls">
+      <label>
+        Measure that night
+        <select class="dash-select" id="fi-outcome" aria-label="Measure">
+          <option value="recovery">Recovery score (SD)</option>
+          <option value="sleep">Sleep score (SD)</option>
+          <option value="hrv_ln">HRV (%)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="avg_hr">Average night heart rate (bpm)</option>
+          <option value="readiness">Readiness (points)</option>
+          <option value="total_min" selected>Total sleep (min)</option>
+          <option value="deep_min">Deep sleep (min)</option>
+          <option value="rem_min">REM sleep (min)</option>
+          <option value="efficiency_pct">Sleep efficiency (points)</option>
+          <option value="day_stress">Daytime stress (min)</option>
+          <option value="day_recovery">Daytime recovery (min)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot sw-1"></i>
+        Filled: clear after the multiple-test correction
+      </span>
+      <span>Ring: suggestive (p under 0.05 only)</span>
+      <span>Grey: no clear effect</span>
+      <span>n: nights with the food, of all nights (one number: an amount, every night counts)</span>
+    </div>
+    <div class="hd-chart" data-draw="fi_forest"></div>
+    <p class="hd-sub" data-text="food.food-items.sub"></p>
+  </div>
+  <details class="hd-edit">
+    <summary>Every estimate, with the plain comparisons</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th data-field="kind">Estimate</th>
+            <th data-field="exposure_label">Factor</th>
+            <th data-field="unit_label">Unit</th>
+            <th data-field="outcome_label">Outcome</th>
+            <th data-field="effect" class="hd-r">Effect</th>
+            <th data-field="ci_lo" class="hd-r">95% low</th>
+            <th data-field="ci_hi" class="hd-r">95% high</th>
+            <th data-field="p" class="hd-r">p</th>
+            <th data-field="q" class="hd-r">q</th>
+            <th data-field="n" class="hd-r">Nights</th>
+            <th data-field="n_exposed" class="hd-r">Exposed</th>
+            <th data-field="verdict">Read</th>
+          </tr>
+        </thead>
+        <tbody data-draw="fi_table"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section id="fd-drivers" class="hd-sec">
+  <h2>Earlier food hypotheses</h2>
+  <p class="hd-lede">Illustrative comparisons from the supplied report. The underlying food models cannot be independently refitted from the daily totals.</p>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th>Food</th>
+          <th class="hd-r">Nights with it</th>
+          <th>Your data now</th>
+          <th>Verdict on the claim</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_fd"></tbody>
+    </table>
+  </div>
+  <p class="hd-sub" data-text="food.fd-drivers.sub"></p>
+</section>
+
+<p class="hd-xlink" id="lv-xlink" data-text="food.top.xlink-2"></p>
+<section id="timing" class="hd-sec">
+  <h2>Meal, coffee and bedtime timing</h2>
+  <p class="hd-lede">Illustrative time comparisons. Work schedules and weekends may affect both timing and sleep.</p>
+  <div class="hd-tiles" data-draw="tm_tiles"></div>
+  <div class="hd-card" id="tm-clock">
+    <h3>Differences by time of day</h3>
+    <div class="hd-controls">
+      <label>
+        Measure
+        <select class="dash-select" id="tc-outcome" aria-label="Measure">
+          <option value="total_min" selected>Total sleep (min)</option>
+          <option value="deep_min">Deep sleep (min)</option>
+          <option value="rem_min">REM sleep (min)</option>
+          <option value="efficiency_pct">Sleep efficiency (points)</option>
+          <option value="latency_min">Time to fall asleep (min)</option>
+          <option value="hrv_ln">HRV (%)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="readiness">Readiness (points)</option>
+          <option value="sleep">Sleep score (SD)</option>
+          <option value="recovery">Recovery score (SD)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot sw-1"></i>
+        The night against a typical one, with its 95% range
+      </span>
+      <span>
+        <i class="hd-dot lv-ring"></i>
+        Where you've been over the last 8 weeks
+      </span>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_tc"></div>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Timing and same-night outcomes</h3>
+    <div class="hd-controls">
+      <label>
+        Outcome
+        <select class="dash-select" id="tm-outcome" aria-label="Outcome">
+          <option value="total_min" selected>Total sleep (min)</option>
+          <option value="deep_min">Deep sleep (min)</option>
+          <option value="rem_min">REM sleep (min)</option>
+          <option value="latency_min">Time to fall asleep (min)</option>
+          <option value="efficiency_pct">Sleep efficiency (points)</option>
+          <option value="awake_min">Awake in bed (min)</option>
+          <option value="hrv_ln">HRV (%)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="readiness">Readiness next morning (points)</option>
+          <option value="temp_dev_f">Skin temperature vs baseline (°F)</option>
+          <option value="wt_chg">Next-morning weight change (lb)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-chart" data-draw="ch_tm_fx"></div>
+    <details class="hd-edit">
+      <summary>By quarter of each timing measure: raw, so a late night shows up in every row</summary>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Measure</th>
+              <th class="hd-r">Lowest quarter</th>
+              <th class="hd-r">2nd</th>
+              <th class="hd-r">3rd</th>
+              <th class="hd-r">Highest quarter</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_tm_bins"></tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="alcohol" class="hd-sec">
+  <h2>Alcohol</h2>
+  <p class="hd-lede">Illustrative drinking patterns and model estimates. Late meals, weekends and changes in sleep timing can also explain differences between nights. See the intervals and night counts below.</p>
+  <div class="hd-tiles" data-draw="al_tiles"></div>
+
+  <div class="hd-card" id="al-amount">
+    <h3>How much you drink</h3>
+    <div class="hd-controls">
+      <label>
+        By
+        <select class="dash-select" id="al-period" aria-label="Period">
+          <option value="week" selected>Week (last 52)</option>
+          <option value="month">Month (a week, on average)</option>
+          <option value="year">Year (a week, on average)</option>
+        </select>
+      </label>
+      <label>
+        In
+        <select class="dash-select" id="al-unit" aria-label="Unit">
+          <option value="drinks" selected>Standard drinks (14 g of alcohol)</option>
+          <option value="ml">ml of pure alcohol</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot" style="background: var(--chart-muted)"></i>
+        Partial period, or under 70% of days logged
+      </span>
+    </div>
+    <div class="hd-chart" data-draw="ch_al"></div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="al-dose">
+      <h3>The next nights, by how much you drank</h3>
+      <div class="hd-controls">
+        <label>
+          Outcome
+          <select class="dash-select" id="al-outcome" aria-label="Outcome">
+            <option value="hrv_ln" selected>HRV (%)</option>
+            <option value="lowest_hr">Lowest night heart rate (bpm)</option>
+            <option value="readiness">Readiness (points)</option>
+            <option value="resp_rate">Breathing rate (a minute)</option>
+            <option value="temp_f">Skin temperature (°F)</option>
+            <option value="total_min">Total sleep (min)</option>
+            <option value="deep_min">Deep sleep (min)</option>
+            <option value="rem_min">REM sleep (min)</option>
+            <option value="efficiency_pct">Sleep efficiency (points)</option>
+          </select>
+        </label>
+        <label>
+          Night
+          <select class="dash-select" id="al-night" aria-label="Night">
+            <option value="night1" selected>Next night</option>
+            <option value="night2">Second night</option>
+          </select>
+        </label>
+      </div>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot" style="background: var(--chart-reference)"></i>
+          Clear after the multiple-test correction
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--chart-muted)"></i>
+          Not clear (hover a row for p and q)
+        </span>
+      </div>
+      <div class="hd-chart" data-draw="al_forest"></div>
+    </div>
+    <div class="hd-card" id="al-year">
+      <h3>By year, half-year and life phase</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Period</th>
+              <th class="hd-r">Drinks a week</th>
+              <th class="hd-r">Drinking days a week</th>
+              <th class="hd-r">Drinks on a drinking day</th>
+              <th class="hd-r">Days over 4</th>
+              <th class="hd-r hd-lo">Share drunk on days over 4</th>
+              <th class="hd-r hd-lo">ml a week</th>
+              <th class="hd-r hd-lo">Most in a day</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_al_year"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <details class="hd-edit">
+    <summary>Every dose estimate (bold: clear after the correction; hover a cell for its range)</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Night</th>
+            <th>Outcome</th>
+            <th class="hd-r">Half to 1</th>
+            <th class="hd-r">1-2</th>
+            <th class="hd-r">2-3</th>
+            <th class="hd-r">3-4</th>
+            <th class="hd-r">More than 4</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_al_dose"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section id="fat" class="hd-sec">
+  <h2>Fat by type</h2>
+  <div class="hd-card" id="fat-take">
+    <p class="hd-lede">Saturated fat, calorie share and day counts use complete daily records. The remaining fat components, ingredient breakdowns and fitted models are illustrative. No item-level records are available.</p>
+  </div>
+  <div class="hd-tiles" data-draw="fat_tiles"></div>
+  <div class="hd-card" id="fat-month">
+    <h3>Monthly saturated fat with illustrative estimates for other fats</h3>
+    <div class="hd-chart hd-tall" data-draw="ch_fat"></div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="fat-o6">
+      <h3>Omega-6 a day (Cronometer months)</h3>
+      <div class="hd-chart hd-ld-net" data-draw="ch_fat_o6"></div>
+      <h3 class="hd-ld-l">Days a week with a seed-oil food</h3>
+      <div class="hd-chart hd-ld-net" data-draw="ch_fat_seed"></div>
+    </div>
+    <div class="hd-card" id="fat-src">
+      <h3 data-text="food.fat.omega6-title"></h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th class="hd-r">A day</th>
+              <th class="hd-r">Share</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_fat_src"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="hd-card" id="fat-labs" style="margin-top: var(--gap-md)">
+    <h3>Before each blood draw: fat over the 90 days before, and your lipids</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Draw</th>
+            <th class="hd-r">Saturated (g)</th>
+            <th class="hd-r">Saturated, % of calories</th>
+            <th class="hd-r hd-lo">Mono (g)</th>
+            <th class="hd-r hd-lo">Poly (g)</th>
+            <th class="hd-r hd-lo">Omega-6 (g)</th>
+            <th class="hd-r">ApoB (mg/dL)</th>
+            <th class="hd-r">LDL-C (mg/dL)</th>
+            <th class="hd-r hd-lo">HDL-C (mg/dL)</th>
+            <th class="hd-r hd-lo">Triglycerides (mg/dL)</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_fat_labs"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-card" id="fat-fx" style="margin-top: var(--gap-md)">
+    <h3>Fat type against the next night</h3>
+    <div class="hd-legend">
+      <span>
+        <b>Bold:</b>
+        clear after the correction
+      </span>
+      <span>Grey: no clear effect</span>
+      <span>Hover a cell for its range</span>
+    </div>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Change that day</th>
+            <th>Days</th>
+            <th class="hd-r">Sleep score</th>
+            <th class="hd-r">Recovery score</th>
+            <th class="hd-r">HRV</th>
+            <th class="hd-r">Deep (min)</th>
+            <th class="hd-r">Total sleep (min)</th>
+            <th class="hd-r hd-lo">Lowest HR (bpm)</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_fat_fx"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="swaps" class="hd-sec">
+  <h2>Saturated fat, sodium and fiber: sources and swaps</h2>
+  <div class="hd-tiles" data-draw="sw_tiles"></div>
+  <div class="hd-card" id="sw-table">
+    <h3>Illustrative food substitutions</h3>
+    <p class="hd-sub">The estimates below come from supplied food categories. Individual substitutions may overlap. They are excluded from the calculated averages above.</p>
+    <div class="hd-controls">
+      <label>
+        Nutrient
+        <select class="dash-select" id="sw-nut" aria-label="Nutrient">
+          <option value="sfa" selected>Saturated fat</option>
+          <option value="na">Sodium</option>
+          <option value="fib">Fiber</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Food or habit</th>
+            <th>Now (latest 4 weeks)</th>
+            <th>Alternative</th>
+            <th class="hd-r">Change a day</th>
+            <th class="hd-r hd-lo">Per use</th>
+            <th class="hd-lo">Basis</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_swaps"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="sw-src">
+      <h3 data-text="food.swaps.sources-title"></h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Food group</th>
+              <th class="hd-r">A day</th>
+              <th class="hd-r">Share</th>
+              <th class="hd-r hd-lo">Days a week</th>
+              <th class="hd-lo">Main foods</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_src_cat"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="hd-card" id="sw-freq">
+      <h3>How often those groups show up (days a week)</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Food group</th>
+              <th class="hd-r" data-text="food.swaps.first-window"></th>
+              <th class="hd-r">12 weeks before</th>
+              <th class="hd-r">Latest 4 weeks</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_src_freq"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pl-food" class="hd-sec">
+  <h2>Food habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="food"></ol>
+</section>
+
+
+<details class="hd-card hd-method" id="notes-food">
+  <summary>Notes on these numbers</summary>
+  <div class="hd-mgroup">
+    <h3>Meal, coffee and bedtime timing</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="timing" data-method></ul>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Alcohol</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="alcohol" data-method></ul>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Fat by type</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="fat" data-method></ul>
+  </div>
+</details>

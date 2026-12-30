@@ -1,0 +1,9 @@
+[
+  {"source":"Apple Watch","coverage":"2009-12-21 – 2011-12-17","last_ingest":"2011-12-17 · 2 d old","validation":"727 unique keys · 0 duplicates · steps ≥ 0 · 5 counts reconciled","known_gaps":"0 of 28 days missing or incomplete"},
+  {"source":"Oura","coverage":"2009-12-21 – 2011-12-17","last_ingest":"2011-12-17 · 2 d old","validation":"705 unique keys · 0 duplicates · total_min 0–1440 · 7 counts reconciled","known_gaps":"2 of 28 days missing or incomplete"},
+  {"source":"Boostcamp","coverage":"2009-12-21 – 2011-12-14","last_ingest":"2011-12-14 · 5 d old","validation":"538 unique keys · 0 duplicates · e1rm_top_lb ≥ 0 · Identity checked","known_gaps":"272 event dates · no daily schedule"},
+  {"source":"Cronometer","coverage":"2009-12-21 – 2011-12-17","last_ingest":"2011-12-17 · 2 d old","validation":"727 unique keys · 0 duplicates · kcal ≥ 0 · 6 counts reconciled","known_gaps":"1 of 28 days missing or incomplete"},
+  {"source":"Withings","coverage":"2009-12-21 – 2011-12-17","last_ingest":"2011-12-17 · 2 d old","validation":"727 unique keys · 0 duplicates · weight_lb ≥ 0 · 1 counts reconciled","known_gaps":"11 of 28 days missing or incomplete"},
+  {"source":"DEXA","coverage":"2009-12-28 – 2011-11-16","last_ingest":"2011-11-16 · 33 d old","validation":"13 unique keys · 0 duplicates · lean_tissue_lbs_normalized ≥ 0 · 7 scan series checked","known_gaps":"13 event dates · no daily schedule"},
+  {"source":"Lab results","coverage":"2010-04-14 – 2011-10-12","last_ingest":"2011-10-12 · 68 d old","validation":"60 unique keys · 0 duplicates · value ≥ 0 · Identity checked","known_gaps":"4 event dates · no daily schedule"}
+]

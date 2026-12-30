@@ -1,0 +1,6 @@
+[
+  {"rank":1,"kind":"suggestive","exposure":"stew_dinner","text":null},
+  {"rank":2,"kind":"suggestive","exposure":"dinner10","text":null},
+  {"rank":4,"kind":"none","exposure":null,"text":"No clear next-night effect of the other foods."},
+  {"rank":5,"kind":"none","exposure":null,"text":"Not enough nights to test late coffee."}
+]

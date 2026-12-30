@@ -1,0 +1,95 @@
+<section id="data" class="hd-sec">
+  <h2>Data quality</h2>
+  <section class="hd-card" id="audit-trail">
+    <h3>What the build checked</h3>
+    <p>The release checks recalculate 17 daily averages and counts, four food measures, the number of logged days and the sleep verdict. They also compare seven scan series against the same stored values.</p>
+    <p>Seven original scan readings disagree. The reported changes are withheld. <a href="#scan-conflicts">Compare the original readings</a></p>
+    <p>Source age uses the latest usable date and the example clock. Daily gaps cover the final 28 days. Each range check names the field it tests. Weekly routines, fitted trends and historical models are illustrative.</p>
+  </section>
+  <h3 style="margin-top:var(--gap-md)">Freshness</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="source">Source</th>
+          <th data-field="as_of">As of</th>
+          <th data-field="age_days" class="hd-r">Age, days</th>
+          <th data-field="state">State</th>
+          <th data-field="aging_days" class="hd-r">Aging after</th>
+          <th data-field="stale_days" class="hd-r">Stale after</th>
+          <th data-field="fix">What fixes it</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_fresh"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Coverage and validation</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="source">Source</th>
+          <th data-field="coverage">Coverage</th>
+          <th data-field="last_ingest">Latest usable date</th>
+          <th data-field="validation">Validation</th>
+          <th data-field="known_gaps">Known gaps</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_quality"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Noise gates</h3>
+  <p class="hd-sub">A change must exceed the example noise threshold. This is a separate question from meeting a target. Absolute protein and the illness flag are supplied illustrations without supporting daily records.</p>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="label">Metric</th>
+          <th data-field="source">Source</th>
+          <th data-field="as_of">As of</th>
+          <th data-field="last28" class="hd-r">Last 28 d</th>
+          <th data-field="prior90" class="hd-r">Prior 90 d</th>
+          <th data-field="delta" class="hd-r">Δ</th>
+          <th data-field="gate" class="hd-r">Gate</th>
+          <th data-field="last28_n" class="hd-r">Days</th>
+          <th data-field="status">Status</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_gates"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Lab reference change values</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="biomarker">Biomarker</th>
+          <th data-field="cvi_pct" class="hd-r">CVi %</th>
+          <th data-field="cva_pct" class="hd-r">CVa %</th>
+          <th data-field="rcv_pct" class="hd-r">RCV %</th>
+          <th data-field="note">Note</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_rcv"></tbody>
+    </table>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">Changelog</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="date">Refresh</th>
+          <th data-field="figure">Figure</th>
+          <th data-field="old">Old</th>
+          <th data-field="new">New</th>
+          <th data-field="note">Note</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_changelog"></tbody>
+    </table>
+  </div>
+</section>
+<section id="pl-data" class="hd-sec">
+  <h2>Data habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="data"></ol>
+</section>

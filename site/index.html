@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Health dashboard · Fictional case study</title>
+    <!-- styles -->
+  </head>
+  <body>
+    <p id="loading" role="status">Preparing the sample dashboard…</p>
+    <noscript>Open this file in a browser with JavaScript enabled.</noscript>
+    <main id="dash-root" hidden>
+      <div class="hd" id="panels">
+        <header id="top">
+          <div class="edition">
+            <div>
+              <strong>Aaron Work Labs</strong>
+              <span>Fictional data · Read only</span>
+            </div>
+            <button id="inspect" type="button" aria-pressed="false" aria-describedby="inspect-hint">Inspect numbers</button>
+          </div>
+          <p id="inspect-hint" hidden>Choose an underlined value to see its source. Press Escape to leave inspection.</p>
+          <h1 class="hd-title">Health dashboard</h1>
+          <p class="hd-lede" id="edition-caption"></p>
+          <div class="hd-tabs" id="tab-bar" role="tablist" aria-label="Dashboard tabs"></div>
+          <div id="no-labs" role="status" hidden>Lab results are unavailable.</div>
+        </header>
+      </div>
+      <dialog id="source-dialog" aria-labelledby="source-title">
+        <div class="edition">
+          <strong>Fictional data</strong>
+          <button id="close-source" type="button" autofocus>Close</button>
+        </div>
+        <h2 id="source-title">Source record</h2>
+        <div id="source-method"></div>
+        <dl id="source-summary"></dl>
+        <details>
+          <summary>View original records</summary>
+          <pre id="source-row"></pre>
+        </details>
+      </dialog>
+    </main>
+    <!-- scripts -->
+  </body>
+</html>

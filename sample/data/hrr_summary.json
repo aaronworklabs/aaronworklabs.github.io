@@ -1,0 +1,17 @@
+[
+  {"id":"q_2010Q3","kind":"quarter","period":"2010Q3","label":"2010 Q3","partial":false,"sessions":4,"hrr60":13.7,"hrr120":38,"peak":182.9,"z5_hrr60":13.3,"z5_hrr120":37.2,"z5_ints":7,"apple":31.2,"apple_n":21},
+  {"id":"q_2010Q4","kind":"quarter","period":"2010Q4","label":"2010 Q4","partial":false,"sessions":11,"hrr60":13.8,"hrr120":38.4,"peak":178.7,"z5_hrr60":13.4,"z5_hrr120":37.6,"z5_ints":25,"apple":32.3,"apple_n":12},
+  {"id":"q_2011Q1","kind":"quarter","period":"2011Q1","label":"2011 Q1","partial":false,"sessions":7,"hrr60":14.8,"hrr120":41.2,"peak":179.3,"z5_hrr60":14.4,"z5_hrr120":40.4,"z5_ints":16,"apple":26.2,"apple_n":34},
+  {"id":"q_2011Q2","kind":"quarter","period":"2011Q2","label":"2011 Q2","partial":false,"sessions":10,"hrr60":13.7,"hrr120":38,"peak":179,"z5_hrr60":13.3,"z5_hrr120":37.2,"z5_ints":17,"apple":31,"apple_n":30},
+  {"id":"q_2011Q3","kind":"quarter","period":"2011Q3","label":"2011 Q3","partial":false,"sessions":10,"hrr60":13.7,"hrr120":38.2,"peak":179.1,"z5_hrr60":13.4,"z5_hrr120":37.4,"z5_ints":20,"apple":30.5,"apple_n":15},
+  {"id":"q_2011Q4","kind":"quarter","period":"2011Q4","label":"2011 Q4","partial":true,"sessions":8,"hrr60":14.2,"hrr120":39.6,"peak":181.2,"z5_hrr60":13.9,"z5_hrr120":38.8,"z5_ints":22,"apple":26.6,"apple_n":22},
+  {"id":"ph_before","kind":"phase","period":null,"label":"Season one","partial":null,"sessions":15,"hrr60":13.7,"hrr120":38.1,"peak":179.2,"z5_hrr60":13.4,"z5_hrr120":37.3,"z5_ints":32,"apple":32.4,"apple_n":23},
+  {"id":"ph_now","kind":"phase","period":null,"label":"Season two","partial":null,"sessions":35,"hrr60":13.8,"hrr120":38.2,"peak":179.3,"z5_hrr60":13.4,"z5_hrr120":37.4,"z5_ints":75,"apple":31,"apple_n":40},
+  {"id":"ph_last_90_days","kind":"phase","period":null,"label":"Last 90 days","partial":null,"sessions":9,"hrr60":14.1,"hrr120":39.1,"peak":181.2,"z5_hrr60":13.7,"z5_hrr120":38.3,"z5_ints":25,"apple":32.8,"apple_n":37},
+  {"id":"trend_hrr60","kind":"model","slope":-0.9,"ci_lo":-2.4,"ci_hi":0.6,"verdict":"no clear trend"},
+  {"id":"trend_hrr120","kind":"model","slope":-2.6,"ci_lo":-4.7,"ci_hi":-0.5,"verdict":"clear"},
+  {"id":"trend_z5_hrr60","kind":"model","slope":-0.8,"ci_lo":-2.6,"ci_hi":1,"verdict":"no clear trend"},
+  {"id":"trend_z5_hrr120","kind":"model","slope":-2.4,"ci_lo":-4.9,"ci_hi":0.1,"verdict":"no clear trend"},
+  {"id":"z182","kind":"sens","slope":-2.1,"ci_lo":-4.8,"ci_hi":0.6,"verdict":"no clear trend","z5_ints":88},
+  {"id":"z5_vs_sub","kind":"paired","slope":-2.9,"sessions":14}
+]

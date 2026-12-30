@@ -1,0 +1,207 @@
+{
+  "activity.hrr.every": "Every interval peak",
+  "activity.hrr.zone5-aria": " at 175 bpm or more",
+  "activity.hrr.zone5-empty": "No interval peaks at 175+ bpm yet.",
+  "activity.hrr.zone5-note": "The sample has {sessions} sessions with a peak in zone 5, the lowest at {lowest} bpm. With {intervals} of those intervals the change is {slope} bpm a year. In the {both} sessions with both kinds, the zone 5 ones differ by {gap} bpm. Counting only the highest peaks, the change is {higher} bpm a year.",
+  "activity.hrr.zone5-only": "Zone 5 peaks only (175+ bpm)",
+  "activity.hrr.zone5-peaked": "sessions, peaked at 175+",
+  "activity.hrr.zone5-tile": "Zone 5 intervals only (175+ bpm)",
+  "activity.hrr.zone5-tip": "intervals peaked at 175+",
+  "activity.range.all": "All, since Dec 2009",
+  "activity.zones": [
+    "Below zone 1 (under 115)",
+    "Zone 1 (115-128)",
+    "Zone 2 (129-137)",
+    "Zone 3 (138-157)",
+    "Zone 4 (158-174)",
+    "Zone 5 (175+)"
+  ],
+  "activity.zones.lede": "The guideline is 150 to 300 easy minutes a week, or half that when they are hard. The sample sits near the lower end.",
+  "activity.zones.share-aria": "Share of cardio time in the easy zones, each month of the sample",
+  "body.balance-notes": [
+    "body.balance-notes.energy",
+    "body.balance-notes.gap",
+    "body.balance-notes.devices",
+    "body.balance-notes.open",
+    "body.balance-notes.fill"
+  ],
+  "body.balance-notes.devices": "In {year} the two devices are {apart} kcal a day apart.",
+  "body.balance-notes.energy": "A pound of fat is counted as 3,500 kcal and a pound of lean as 600.",
+  "body.balance-notes.fill": "Days without a log use the average of the days around them.",
+  "body.balance-notes.gap": "The gap is logged food minus what the body change implies.",
+  "body.balance-notes.open": "The latest interval stays open until the next scan.",
+  "body.bf-balance.lede": "A daily estimate that carries body fat from one scan to the next, using weigh-ins, logged food and energy burned.",
+  "body.bf-balance.sub": "The line is the estimate; the squares are the scans; the band is its 95% range.",
+  "body.bf-balance.sub-2": "Each estimate was made <b>before</b> its scan, from the data up to that day.",
+  "body.bf-balance.sub-3": "The ring and the Watch disagree on energy burned, and neither matches the scans on its own.",
+  "body.bf-balance.sub-4": "The projection assumes the last four weeks <b>carry on unchanged</b>.",
+  "body.body.sub": "Latest scan <b data-draw=\"number\" data-source=\"dexa_lsc\" data-field=\"date\" data-format=\"date\">—</b>, against the one on <b data-draw=\"number\" data-source=\"dexa_lsc\" data-field=\"prev_date\" data-format=\"date\">—</b>.",
+  "body.fat-ceiling": "18",
+  "body.lean-attr.lede": "<span class=\"la-say\" data-grp=\"energy\" data-out=\"fat\"><span data-draw=\"la_case\"></span><span class=\"la-yes\">Fat moves with one measure: <b data-draw=\"la_name\" data-case=\"lower\">—</b>, <b data-draw=\"la_num\" data-f=\"slope\">—</b> lb a month <span data-draw=\"la_per\">—</span> (95% <span data-draw=\"la_num\" data-f=\"lo\">—</span> to <span data-draw=\"la_num\" data-f=\"hi\">—</span>, R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>, <span data-draw=\"la_num\" data-f=\"n\">—</span> intervals).</span><span class=\"la-no\">Fat follows none of these measures: the closest is <b data-draw=\"la_name\" data-case=\"lower\">—</b> (R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>).</span></span>\n<span class=\"la-say\" data-grp=\"energy\" data-out=\"lean\"><span data-draw=\"la_case\"></span><span class=\"la-yes\">Lean mass moves with one measure: <b data-draw=\"la_name\" data-case=\"lower\">—</b>, <b data-draw=\"la_num\" data-f=\"slope\">—</b> lb a month <span data-draw=\"la_per\">—</span> (95% <span data-draw=\"la_num\" data-f=\"lo\">—</span> to <span data-draw=\"la_num\" data-f=\"hi\">—</span>, R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>, <span data-draw=\"la_num\" data-f=\"n\">—</span> intervals).</span><span class=\"la-no\">Lean mass follows none of these measures: the closest is <b data-draw=\"la_name\" data-case=\"lower\">—</b> (R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>).</span></span>",
+  "body.lean-attr.lede-2": "<span class=\"la-say\" data-grp=\"volume\" data-out=\"lean\"><span data-draw=\"la_case\"></span><span class=\"la-yes\">Lean mass moves with lifting volume: <b data-draw=\"la_name\" data-case=\"lower\">—</b>, <b data-draw=\"la_num\" data-f=\"slope\">—</b> lb a month <span data-draw=\"la_per\">—</span> (95% <span data-draw=\"la_num\" data-f=\"lo\">—</span> to <span data-draw=\"la_num\" data-f=\"hi\">—</span>, R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>, <span data-draw=\"la_num\" data-f=\"n\">—</span> intervals).</span><span class=\"la-no\">Lean mass does not follow lifting volume in the sample: the closest is <b data-draw=\"la_name\" data-case=\"lower\">—</b> (R² <span data-draw=\"la_num\" data-f=\"r2\">—</span>).</span></span>",
+  "body.lean-drivers.sub": "Latest half-year, <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"block\" data-where=\"last\" data-format=\"text\">—</b> through <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"end\" data-where=\"last\" data-format=\"date\">—</b>: <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"sets_wk\" data-where=\"last\" data-format=\"1\">—</b> working sets a week (<b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"legs_sets_wk\" data-where=\"last\" data-format=\"1\">—</b> on legs), <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"kcal_in\" data-where=\"last\" data-format=\"0\">—</b> kcal a day and <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"protein_g_kg\" data-where=\"last\" data-format=\"2\">—</b> g/kg of protein. Lean mass ended at <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"lean_end\" data-where=\"last\" data-format=\"1\">—</b> lb, <b data-draw=\"number\" data-source=\"lean_blocks\" data-field=\"lean_change\" data-where=\"last\" data-format=\"+2\">—</b> lb over the half-year.",
+  "body.lean.ranges": [
+    [
+      "2009-12-21",
+      "Since Dec 2009"
+    ],
+    [
+      "365",
+      "1 year"
+    ],
+    [
+      "180",
+      "6 months"
+    ]
+  ],
+  "body.region-attr.lede": "<span class=\"ra-say\"><span data-draw=\"ra_case\"></span><span data-draw=\"ra_num\" data-f=\"region\">—</span> lean trend: <b data-draw=\"ra_num\" data-f=\"trend_now\" data-fmt=\"plain\" data-d=\"1\">—</b> lb, <span data-draw=\"ra_num\" data-f=\"d_1y\">—</span> lb in 12 months and <span data-draw=\"ra_num\" data-f=\"from_peak\">—</span> lb from the peak of <span data-draw=\"ra_num\" data-f=\"peak_date\">—</span>. Lately <b data-draw=\"ra_num\" data-f=\"sets_12wk\" data-fmt=\"plain\" data-d=\"1\">—</b> sets a week, against <span data-draw=\"ra_num\" data-f=\"sets_peak_era\" data-fmt=\"plain\" data-d=\"1\">—</span> around that peak. <span class=\"ra-yes\">Over <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"n\" data-fmt=\"plain\" data-d=\"0\">—</span> scan intervals the two move together: <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"slope\">—</span> lb a month per +5 sets a week (95% <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"lo\">—</span> to <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"hi\">—</span>).</span><span class=\"ra-no\">Over <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"n\" data-fmt=\"plain\" data-d=\"0\">—</span> scan intervals no clear link shows: <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"slope\">—</span> lb a month per +5 sets a week (95% <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"lo\">—</span> to <span data-draw=\"ra_num\" data-src=\"a\" data-f=\"hi\">—</span>).</span></span>",
+  "body.region.peak-window": "Sets/wk, early 2011",
+  "body.scans-from": "2009-12-21",
+  "body.why": [
+    "body.why.scans",
+    "body.why.floor",
+    "body.why.changed",
+    "body.why.unproven",
+    "body.why.fuller",
+    "body.why.gap",
+    "body.why.moved",
+    "body.why.tighter"
+  ],
+  "body.why.changed": "**What went in. **The estimate uses {weights} weigh-ins and {scans} scans, and misses by {miss} points.",
+  "body.why.floor": "**There is a floor. **Scan noise alone gives a miss of {floor} points; the estimate misses by {miss}.",
+  "body.why.fuller": "**Food logs drift. **The carry-over is {drift}.",
+  "body.why.gap": "**The gap stays. **Logged food and body change never quite agree.",
+  "body.why.moved": "**Some intervals moved it. **{intervals}",
+  "body.why.scans": "**Scans are noisy too. **Lean and fat errors run against each other, with a correlation of {correlation}.",
+  "body.why.tighter": "**How to tighten it. **More weigh-ins, on the same scale, before breakfast.",
+  "body.why.unproven": "**Not proven yet. **The next sample scan is the test.",
+  "cohort.average.over": "at or over the group average of {ref}",
+  "cohort.average.under": "under the group average of {ref}",
+  "cohort.hscrp.over": "over the group median ({ref}), still under 1 mg/L",
+  "cohort.hscrp.under": "under the group median ({ref})",
+  "cohort.lpa.over": "over the group median ({ref}), under the high line",
+  "cohort.lpa.under": "at or under the group median ({ref})",
+  "food.compare.nutrients": "Nutrients (all logged nights in the sample)",
+  "food.factor.alcohol_tag": "A day tagged \"alcohol\" (vs untagged)",
+  "food.factor.caf100": "Each extra 100 mg of caffeine that day",
+  "food.factor.caf_after14": "Any caffeine after 2 PM (vs none)",
+  "food.factor.caf_dinner": "A drink with caffeine at dinner (vs none)",
+  "food.factor.dinner10": "Each 10 more points of the day's calories at dinner",
+  "food.factor.drinks": "Each alcoholic drink that day",
+  "food.factor.kcal_na500": "Each extra 500 kcal of food that day",
+  "food.factor.last_food": "Each hour later for the last food of the day",
+  "food.factor.late_prot": "A snack after 9 PM (vs none)",
+  "food.factor.sodium_g": "Each extra 1,000 mg of sodium that day",
+  "food.factor.soup_lunch": "Soup at lunch (vs a lunch without)",
+  "food.factor.stew_dinner": "Stew at dinner (vs a dinner without)",
+  "food.fat.omega6-title": "Where the omega-6 comes from, Jun to Dec 2011",
+  "food.fd-drivers.lede": "Alcohol is the one flagged item that still shows. The rest no longer stand out in the sample.",
+  "food.fd-drivers.sub": "Foods eaten too rarely to test are left out; single dishes are under <a href=\"#food-items\">specific foods</a>.",
+  "food.food-items.sub": "Single foods and habits, each against the nights without it.",
+  "food.food.sub": "One model holds every factor at once, so each bar is that factor alone.",
+  "food.food.sub-2": "These compare plain averages of the same nights, with nothing held level.",
+  "food.log.now-nights": "Cronometer nights only (Jun 2011 on)",
+  "food.log.since": "since Dec 2009",
+  "food.nutrition.stretch": {
+    "protein": 1.9,
+    "satfat": 20,
+    "fiber": 36
+  },
+  "food.omega3-note": " (food only)",
+  "food.range.all": "All, since Dec 2009",
+  "food.swaps.first-window": "Jun to Aug",
+  "food.swaps.sources-title": "Largest sources, Jun to Aug 2011",
+  "food.top.xlink": "What the food did to body composition is under <a href=\"#lean-drivers\">Body</a>, with <a href=\"#la-energy\">calories and protein</a> on their own.",
+  "food.top.xlink-2": "The same nights, with activity and sauna in the model, are under <a href=\"#levers\">what helps your nights</a>.",
+  "food.window.all": "Full history, since Dec 2009",
+  "food.window.now": "Cronometer, since Jun 2011",
+  "food.window.tags": "Oura alcohol tags, since Dec 2009",
+  "labs.before.last-protein": "Evening before: last protein (clock)",
+  "labs.key": [
+    [
+      "apob",
+      "Apolipoprotein B (ApoB)"
+    ],
+    [
+      "ldl_c",
+      "LDL-Cholesterol"
+    ],
+    [
+      "hdl_c",
+      "HDL-Cholesterol"
+    ],
+    [
+      "tg",
+      "Triglycerides"
+    ],
+    [
+      "non_hdl",
+      "Non-HDL Cholesterol"
+    ],
+    [
+      "lpa",
+      "Lipoprotein (a)"
+    ],
+    [
+      "hba1c",
+      "Hemoglobin A1c (HbA1c)"
+    ],
+    [
+      "hscrp",
+      "High-Sensitivity C-Reactive Protein (hs-CRP)"
+    ],
+    [
+      "alt",
+      "Alanine Aminotransferase (ALT)"
+    ],
+    [
+      "vit_d",
+      "Vitamin D"
+    ]
+  ],
+  "overview.cohort.title": "How the sample compares",
+  "overview.ov-cohort.lede": "Each measure against a made-up reference group. The dot is the sample; the ticks are the quartiles.",
+  "overview.ov-experiments.lede": "Ideas to try one at a time. None of them is needed.",
+  "overview.ov-nutrition.mini": "Averages of the logged days in the latest four weeks.",
+  "overview.ov-outcomes.lede": "The latest four weeks against the twelve before, and against the same four weeks a year ago.",
+  "overview.ov-protocols.lede": "Each protocol is judged on its average over the last four home weeks, so one busy week does not flip it.",
+  "page.today": "2011-12-19",
+  "phase.before.long": "Season one (Jan to Dec 2010)",
+  "phase.before.name": "season one",
+  "phase.before.title": "Season one",
+  "phase.now.average": "Season two avg (Jan 2011 on)",
+  "phase.now.from": "Since Jan 2011",
+  "phase.now.long": "Season two (Jan 2011 on)",
+  "phase.now.since": "since Jan 2011",
+  "phase.now.start": "2011-01-01",
+  "sleep.bed.left-out": "{hr} with an odd heart rate, {other} away or with no ring data",
+  "sleep.sauna.compare-year": "2010",
+  "sleep.sauna.evidence": [
+    "sleep.sauna.evidence.doses",
+    "sleep.sauna.evidence.own",
+    "sleep.sauna.evidence.track",
+    "sleep.sauna.evidence.dose"
+  ],
+  "sleep.sauna.evidence.dose": "**Heat per session. **The warm stretch is {warm} minutes in {year}, in the sample.",
+  "sleep.sauna.evidence.doses": "**Study design. **Compare session lengths and temperatures before comparing outcomes.",
+  "sleep.sauna.evidence.own": "**The sample nights. **{own}",
+  "sleep.sauna.evidence.track": "**Session log. **Duration and temperature describe different parts of the exposure.",
+  "sleep.sauna.sub": "The ring reads warmer in the sauna, so minutes above each line stand in for heat.",
+  "sleep.sauna.sub-2": "Medians per session. A session the ring found had no tag that day.",
+  "sleep.sauna.sub-3": "Any session against none, and then more heat among the sessions.",
+  "training.lifts": [
+    "Back Squat",
+    "Bench Press",
+    "Deadlift",
+    "Overhead Press",
+    "Barbell Row",
+    "Pull-Up",
+    "Cable Curl"
+  ],
+  "training.log-from": "2009-12-21",
+  "training.range.all": "All, since Dec 2009",
+  "training.time-from": "2010-01-01",
+  "training.top.xlink": "What the training did to lean mass is under <a href=\"#lean-drivers\">Body</a>, with the <a href=\"#la-volume\">volume link</a> on its own.",
+  "training.tr-muscle.lede": "Back and chest get the most work; calves the least. Each set counts in full for its main muscle and in part for the others.",
+  "training.training.sub": "Workout log through <b data-draw=\"number\" data-source=\"training_status\" data-field=\"as_of\" data-format=\"date\">—</b>. Last session <b data-draw=\"number\" data-source=\"training_status\" data-field=\"last_session\" data-format=\"date\">—</b>; last leg session <b data-draw=\"number\" data-source=\"training_status\" data-field=\"last_leg_session\" data-format=\"date\">—</b>, <b data-draw=\"number\" data-source=\"training_status\" data-field=\"days_since_leg\" data-format=\"0\">—</b> days before that."
+}

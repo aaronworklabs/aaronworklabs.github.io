@@ -1,0 +1,400 @@
+<section id="recovery" class="hd-sec">
+  <h2>Recovery and sleep</h2>
+  <div class="hd-tiles">
+    <div class="hd-tile">
+      <div class="hd-tile-l">Sleep, last 28 days</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=sleep_total" data-format="hm">
+          —
+        </span>
+      </div>
+      <div class="hd-tile-d" data-draw="sleep_goal"></div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">HRV, Oura average</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=hrv" data-format="0">—</span>
+        <span class="hd-u">ms</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=hrv" data-format="+1">—</span>
+        ms vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=hrv" data-format="±1">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="hrv">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Lowest night HR</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=lowest_hr" data-format="1">—</span>
+        <span class="hd-u">bpm</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=lowest_hr" data-format="+1">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=lowest_hr" data-format="±1">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="lowest_hr">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Deep sleep (era C)</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=sleep_deep" data-format="hm">—</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=sleep_deep" data-format="+hm">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=sleep_deep" data-format="±hm">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="sleep_deep">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Efficiency</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=sleep_eff" data-format="1">—</span>
+        <span class="hd-u">%</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=sleep_eff" data-format="+1">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=sleep_eff" data-format="±1">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="sleep_eff">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Readiness</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="gates" data-field="last28_mean" data-where="id=readiness" data-format="1">—</span>
+      </div>
+      <div class="hd-tile-d">
+        <span data-draw="number" data-source="gates" data-field="delta" data-where="id=readiness" data-format="+1">—</span>
+        vs gate
+        <span data-draw="number" data-source="gates" data-field="gate" data-where="id=readiness" data-format="±1">—</span>
+      </div>
+      <div data-draw="gate_chip" data-k="readiness">—</div>
+    </div>
+  </div>
+  <p class="hd-note" data-draw="illness"></p>
+  <div class="hd-controls">
+    <label>
+      Range
+      <select class="dash-select" id="rng-recovery" aria-label="Recovery range">
+        <option value="120">120 days</option>
+        <option value="365">1 year</option>
+        <option value="1095" selected>3 years</option>
+        <option value="0">All</option>
+      </select>
+    </label>
+    <span>Past a year, dots are weekly means and the line an 8-week mean.</span>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="rc-hrv">
+      <h3>Heart rate variability (HRV)</h3>
+      <div class="hd-chart" data-draw="ch_hrv"></div>
+    </div>
+    <div class="hd-card" id="rc-lhr">
+      <h3>Lowest night heart rate</h3>
+      <div class="hd-chart" data-draw="ch_lhr"></div>
+    </div>
+    <div class="hd-card" id="rc-sleep">
+      <h3>Sleep duration</h3>
+      <div class="hd-chart" data-draw="ch_sleep"></div>
+    </div>
+    <div class="hd-card" id="rc-eff">
+      <h3>Sleep efficiency</h3>
+      <div class="hd-chart" data-draw="ch_eff"></div>
+    </div>
+    <div class="hd-card" id="rc-stages">
+      <h3>Deep and REM sleep (current era only)</h3>
+      <div class="hd-legend">
+        <span>
+          <i style="background: var(--chart-reference)"></i>
+          Deep
+        </span>
+        <span>
+          <i style="background: var(--chart-muted)"></i>
+          REM
+        </span>
+        <span>7-day means; 8-week means past a year</span>
+      </div>
+      <div class="hd-chart" data-draw="ch_stages"></div>
+    </div>
+    <div class="hd-card" id="rc-ready">
+      <h3>Readiness</h3>
+      <div class="hd-chart" data-draw="ch_ready"></div>
+    </div>
+    <div class="hd-card" id="rc-alcohol">
+      <h3>Alcohol-tagged days per week</h3>
+      <div class="hd-chart" data-draw="ch_alcohol"></div>
+    </div>
+  </div>
+</section>
+<section id="levers" class="hd-sec">
+  <h2>Next-night associations</h2>
+  <p class="hd-lede">Illustrative model estimates from the fictional report. Training, meals and sleep schedules can change together. Each interval shows the uncertainty around a single association. The q-value adjusts for multiple comparisons.</p>
+  <div class="hd-tiles" data-draw="lv_tiles"></div>
+  <div class="hd-card" id="lv-chart">
+    <h3>Associations by outcome</h3>
+    <div class="hd-controls">
+      <label>
+        Measure
+        <select class="dash-select" id="lv-outcome" aria-label="Measure">
+          <option value="sleep" selected>Sleep score (total, deep, REM, efficiency)</option>
+          <option value="recovery">Recovery score (HRV, lowest heart rate, readiness)</option>
+          <option value="total_min">Total sleep (min)</option>
+          <option value="deep_min">Deep sleep (min)</option>
+          <option value="rem_min">REM sleep (min)</option>
+          <option value="efficiency_pct">Sleep efficiency (points)</option>
+          <option value="latency_min">Time to fall asleep (min)</option>
+          <option value="hrv_ln">HRV (%)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="readiness">Readiness (points)</option>
+        </select>
+      </label>
+      <label>
+        Show
+        <select class="dash-select" id="lv-show" aria-label="Show">
+          <option value="key" selected>Timing, activity and heat, plus any food with a signal</option>
+          <option value="all">Every lever</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot" style="background: var(--chart-reference)"></i>
+        Clear after the multiple-test correction
+      </span>
+      <span>
+        <i class="hd-dot lv-ring"></i>
+        Suggestive (p under 0.05 only)
+      </span>
+      <span>
+        <i class="hd-dot" style="background: var(--chart-muted)"></i>
+        No clear effect
+      </span>
+      <span>Positive values point in the favorable direction for each measure</span>
+    </div>
+    <div class="hd-chart" data-draw="lv_forest"></div>
+  </div>
+  <details class="hd-edit">
+    <summary>Every lever on every measure (bold: clear; grey: no clear effect; hover a cell for its range)</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Lever</th>
+            <th class="hd-r">Sleep score</th>
+            <th class="hd-r">Recovery score</th>
+            <th class="hd-r">Total sleep (min)</th>
+            <th class="hd-r">Deep (min)</th>
+            <th class="hd-r hd-lo">REM (min)</th>
+            <th class="hd-r">HRV</th>
+            <th class="hd-r">Lowest HR (bpm)</th>
+            <th class="hd-r hd-lo">Readiness</th>
+            <th class="hd-r hd-lo">Nights with it</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_lv_all"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+<section id="sauna" class="hd-sec">
+  <h2>Sauna</h2>
+  <p class="hd-lede">Illustrative summaries. Training intensity and season may affect both sauna use and next-night recovery.</p>
+  <div class="hd-tiles" data-draw="sa_tiles"></div>
+  <div class="hd-card" id="sa-month">
+    <h3>Sauna sessions by month</h3>
+    <div class="hd-chart" data-draw="ch_sa_month"></div>
+  </div>
+  <div class="hd-card" id="sh-heat" style="margin-top: var(--gap-md)">
+    <h3>Heat per week from the ring</h3>
+    <div class="hd-tiles" data-draw="sh_tiles"></div>
+    <div class="hd-chart" data-draw="ch_sh"></div>
+    <p class="hd-sub" data-text="sleep.sauna.sub"></p>
+  </div>
+  <div class="hd-card" id="sh-year" style="margin-top: var(--gap-md)">
+    <h3>Heat per session, by period</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th class="hd-r">Sessions (tagged + ring)</th>
+            <th class="hd-r">A week</th>
+            <th class="hd-r">Warm stretch (min)</th>
+            <th class="hd-r">Min at 100 F+</th>
+            <th class="hd-r">Min at 102 F+</th>
+            <th class="hd-r hd-lo">Peak (F)</th>
+            <th class="hd-r hd-lo">With 10+ min at 102 F+</th>
+            <th class="hd-r">Min at 102 F+ a week</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_sh_year"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-text="sleep.sauna.sub-2"></p>
+  </div>
+  <div class="hd-card" id="sh-eff" style="margin-top: var(--gap-md)">
+    <h3>The next night, after a session and after more heat</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Measure</th>
+            <th class="hd-r">A session that day</th>
+            <th class="hd-r">Each 10 more min at 102 F+</th>
+            <th class="hd-r hd-lo">Session nights</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_sh_eff"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-text="sleep.sauna.sub-3"></p>
+  </div>
+  <div class="hd-card" id="sh-lit" style="margin-top: var(--gap-md)">
+    <h3>How to interpret heat exposure</h3>
+    <ul class="hd-fnotes sh-lit" data-draw="sh_lit"></ul>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="sa-year">
+      <h3>By year</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th class="hd-r">Sessions</th>
+              <th class="hd-r">A week</th>
+              <th class="hd-r">Weeks with 3+</th>
+              <th class="hd-r">Rest days</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_sa_year"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="hd-card" id="sa-hrv">
+      <h3>HRV by sauna sessions in the 7 days before</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Sessions</th>
+              <th class="hd-r hd-lo">Nights</th>
+              <th class="hd-r">HRV</th>
+              <th class="hd-r">Lowest HR</th>
+              <th class="hd-r hd-lo">Deep</th>
+              <th class="hd-r">Readiness</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_sa_bins"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="eightsleep" class="hd-sec">
+  <h2>Bedroom and bed temperature (Eight Sleep)</h2>
+  <p class="hd-lede">Illustrative observations and model estimates. Season and time in bed may also explain differences.</p>
+  <div class="hd-tiles" data-draw="es_tiles"></div>
+  <div class="hd-card">
+    <h3>Bedroom and bed temperature by month</h3>
+    <div class="hd-legend">
+      <span>
+        <i class="sw-2"></i>
+        Bed surface
+      </span>
+      <span>
+        <i class="sw-1"></i>
+        Bedroom
+      </span>
+    </div>
+    <div class="hd-chart" data-draw="ch_es_month"></div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card">
+      <h3>Your sleep by fifth of bedroom temperature</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Fifth</th>
+              <th class="hd-r">°F</th>
+              <th class="hd-r hd-lo">Nights</th>
+              <th class="hd-r">Deep</th>
+              <th class="hd-r hd-lo">REM</th>
+              <th class="hd-r">Total</th>
+              <th class="hd-r">HRV</th>
+              <th class="hd-r hd-lo">Low HR</th>
+              <th class="hd-r">Readiness</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_es_q" data-var="room_f"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="hd-card">
+      <h3>Your sleep by fifth of bed-surface temperature</h3>
+      <div class="hd-scroll">
+        <table class="hd-table">
+          <thead>
+            <tr>
+              <th>Fifth</th>
+              <th class="hd-r">°F</th>
+              <th class="hd-r hd-lo">Nights</th>
+              <th class="hd-r">Deep</th>
+              <th class="hd-r hd-lo">REM</th>
+              <th class="hd-r">Total</th>
+              <th class="hd-r">HRV</th>
+              <th class="hd-r hd-lo">Low HR</th>
+              <th class="hd-r">Readiness</th>
+            </tr>
+          </thead>
+          <tbody data-draw="t_es_q" data-var="bed_f"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Night to night, per +1 °F</h3>
+    <div class="hd-controls">
+      <label>
+        Outcome
+        <select class="dash-select" id="es-outcome" aria-label="Outcome">
+          <option value="deep_min" selected>Deep sleep (min)</option>
+          <option value="rem_min">REM sleep (min)</option>
+          <option value="total_min">Total sleep (min)</option>
+          <option value="hrv_oura_ms">HRV (ms)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="readiness">Readiness (points)</option>
+          <option value="awake_min">Awake in bed (min)</option>
+          <option value="efficiency_pct">Sleep efficiency (points)</option>
+          <option value="temp_dev_f">Skin temperature vs baseline (°F)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-chart" data-draw="ch_es_fx"></div>
+  </div>
+</section>
+<section id="pl-sleep" class="hd-sec">
+  <h2>Sleep and recovery habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="sleep"></ol>
+</section>
+
+
+<details class="hd-card hd-method" id="notes-sleep">
+  <summary>Notes on these numbers</summary>
+  <div class="hd-mgroup">
+    <h3>Next-night associations</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="levers" data-method></ul>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Sauna</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="sauna" data-method></ul>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Bedroom and bed temperature (Eight Sleep)</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="temp" data-method></ul>
+  </div>
+</details>

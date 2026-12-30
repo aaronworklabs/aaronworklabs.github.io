@@ -1,0 +1,491 @@
+/* The review uses the original typography, spacing and theme tokens. */
+:root {
+  --sea: light-dark(#197967, #57c4b2);
+  --ochre: light-dark(#bf6b27, #e8a359);
+  --ink-warm: light-dark(#9f4d12, #ffc07d);
+  --tint: color-mix(in srgb, var(--sea) 7%, var(--panel));
+  --line: light-dark(#dfe4e4, #353c3b);
+}
+#dash-root {
+  max-width: 1376px;
+}
+body {
+  background: light-dark(#f6f8f7, #101413);
+}
+#top h1 {
+  line-height: 1.12;
+  letter-spacing: -0.04em;
+}
+.edition strong {
+  letter-spacing: 0.045em;
+  color: var(--sea);
+}
+.hd-tab[aria-selected='true'] {
+  color: var(--sea);
+  border-color: var(--sea);
+}
+.hd-tabs {
+  gap: clamp(0px, 1.8vw, 30px);
+  margin-top: 8px;
+}
+.hd-tab {
+  padding: 11px 10px;
+  margin-bottom: 0;
+}
+.hd-tab:first-child {
+  padding-left: 1px;
+}
+.hd-lede {
+  font-variant-numeric: tabular-nums;
+}
+#edition-caption {
+  margin: 6px 0 4px;
+  white-space: pre-wrap;
+  font-size: 13px;
+}
+#ov-now,
+.profile-grid,
+.result-card,
+#source-method {
+  font-variant-numeric: tabular-nums;
+}
+.spread,
+.daily-labels,
+.scenario-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+}
+.review-heading {
+  margin: 22px 0 13px;
+}
+.hd .review-heading h2,
+.hd .detail-title {
+  font: 400 clamp(22px, 2vw, 27px)/1.15 var(--serif);
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+.hd .detail-title {
+  margin: 28px 0 10px;
+}
+.method-link,
+.detail-link {
+  display: inline-block;
+  padding: 4px 0;
+  border: none;
+  color: var(--sea);
+  font: 550 13px/1.45 var(--sans);
+  background: transparent;
+  text-align: left;
+  text-decoration: none;
+  cursor: pointer;
+}
+.method-link:hover,
+.detail-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.review-cards,
+.profile-grid,
+.side-results {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+.review-cards {
+  grid-template-columns: minmax(0, 1.46fr) minmax(0, 1fr);
+}
+.review-cards.single {
+  grid-template-columns: 1fr;
+}
+.profile-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 455px), 1fr));
+}
+.result-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 22px 25px 17px;
+  background: var(--panel);
+  scroll-margin-top: 20px;
+}
+.review-cards > .result-card {
+  background: linear-gradient(163deg, var(--tint), var(--panel) 48%);
+}
+.result-card h3 {
+  font: 550 17px/1.2 var(--sans);
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+.result-state {
+  font: 550 12px/1.4 var(--sans);
+  color: var(--fg-muted);
+}
+.result-state.missed,
+.target-copy,
+.verdict {
+  color: var(--ink-warm);
+}
+.result-state.met {
+  color: var(--sea);
+}
+.result-card .result-state:before {
+  content: '';
+  display: inline-block;
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+  border-radius: 100%;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+.current-reading {
+  font: 400 clamp(42px, 5.2vw, 72px)/1.07 var(--serif);
+  letter-spacing: -0.05em;
+  margin: 12px 0 0;
+}
+.current-reading small {
+  font: 500 15px var(--sans);
+  letter-spacing: 0;
+  margin-left: 9px;
+  color: var(--fg-muted);
+}
+.target-copy {
+  margin: 3px 0 7px;
+  line-height: 1.4;
+  font-size: 15px;
+}
+.result-card:not(:has(.missed)) .target-copy {
+  color: var(--fg-muted);
+}
+.caption,
+.rule-row,
+.daily-labels,
+.review-note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--fg-muted);
+}
+.daily {
+  margin: 14px 0 12px;
+}
+.daily svg {
+  display: block;
+  width: 100%;
+  height: clamp(110px, 10vw, 150px);
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+.daily-labels {
+  font-size: 12px;
+  margin-top: 4px;
+  gap: 4px;
+}
+.daily-labels output {
+  color: var(--fg);
+  font-weight: 500;
+}
+.rule-row {
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.compact {
+  padding: 14px 19px 10px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 3px 12px;
+}
+.compact h3 {
+  font-size: 15px;
+}
+.compact .spread {
+  grid-column: 1/-1;
+}
+.compact .current-reading {
+  font-size: 38px;
+  margin-top: 0;
+  align-self: end;
+}
+.compact .current-reading small {
+  font-size: 12px;
+  white-space: nowrap;
+}
+.compact .target-copy {
+  font-size: 13px;
+  margin: 0 0 5px;
+}
+.compact .daily {
+  grid-area: 2/2/4/3;
+  align-self: center;
+  margin: 0;
+}
+.compact .daily-labels {
+  justify-content: flex-end;
+}
+.compact .daily-labels span {
+  display: none;
+}
+.compact svg {
+  height: 45px;
+}
+.compact .rule-row {
+  padding-top: 4px;
+  margin-top: 3px;
+}
+.review-note {
+  margin: 12px 0 16px;
+}
+.review-note strong {
+  font-weight: 550;
+  color: var(--fg);
+}
+.review-note .detail-link {
+  margin-left: 4px;
+}
+.report-note {
+  border-left: 2px solid var(--sea);
+  padding-left: 12px;
+  margin-top: 18px;
+}
+.ledger {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.ledger-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1.3fr 0.9fr 0.9fr 0.8fr 1.3fr 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  text-align: right;
+  font-size: 13px;
+}
+.ledger-row + .ledger-row {
+  border-top: 1px solid var(--line);
+}
+.ledger-labels {
+  color: var(--fg-muted);
+  font-size: 12px;
+  background: var(--tint);
+  padding-block: 12px;
+}
+.ledger-row > *:first-child {
+  text-align: left;
+}
+.ledger-row:hover {
+  background: var(--tint);
+}
+.review-fold {
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+.review-fold > summary {
+  padding: 15px 0;
+  font-weight: 500;
+}
+.review-fold[open] {
+  padding-bottom: 16px;
+}
+.review-fold .hd-sec {
+  margin: 16px 0;
+}
+.experiment {
+  border-top: 1px solid var(--line);
+  color: var(--sea);
+}
+.experiment p {
+  color: var(--fg);
+  margin: 0 0 12px;
+}
+.scenario-controls {
+  max-width: 520px;
+}
+.scenario-controls input {
+  flex: 1;
+  min-width: 105px;
+  accent-color: var(--sea);
+}
+.scenario-controls button {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 6px;
+  padding: 8px 14px;
+}
+.formula {
+  display: block;
+  background: var(--tint);
+  font: 400 21px/1.4 var(--serif);
+  color: var(--fg);
+  padding: 12px;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+#source-dialog {
+  width: min(560px, 94vw);
+  max-height: 88dvh;
+}
+#source-dialog .edition {
+  position: sticky;
+  top: -22px;
+  background: var(--panel);
+  padding-top: 12px;
+  z-index: 2;
+}
+#source-summary {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+#source-method .verdict {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--fg);
+}
+.trace-days {
+  color: var(--sea);
+}
+.trace-days table {
+  color: var(--fg);
+  margin-top: 8px;
+}
+.hd .pl-item {
+  display: block;
+}
+svg[role='slider']:focus-visible,
+.method-link:focus-visible,
+.detail-link:focus-visible,
+.review-fold > summary:focus-visible {
+  outline: 2px solid var(--sea);
+  outline-offset: 2px;
+}
+.hd-chart:has(svg[role='slider']):focus-within::after {
+  content: 'Use the arrow keys or tap a position to read the chart.';
+  display: block;
+  color: var(--fg-muted);
+  font-size: 12px;
+}
+@media (max-width: 1030px) {
+  .review-cards {
+    grid-template-columns: 1.16fr 1fr;
+  }
+  .compact {
+    padding: 14px;
+    gap: 4px;
+  }
+  .compact .current-reading {
+    font-size: 32px;
+  }
+  .compact .current-reading small {
+    display: block;
+    margin: 0;
+  }
+  .ledger-row {
+    grid-template-columns: 1.25fr 1.2fr 0.8fr 0.8fr 0.7fr 1fr 1fr;
+  }
+}
+@media (max-width: 820px) {
+  .review-cards {
+    grid-template-columns: 1fr;
+  }
+  .side-results {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  }
+  .ledger-row {
+    grid-template-columns: 1.2fr 1fr 0.6fr 0.9fr;
+    padding: 9px 12px;
+  }
+  .ledger-row :is(.earlier, .change, .goal),
+  .ledger-labels :is(:nth-child(3), :nth-child(4), :nth-child(6)) {
+    display: none;
+  }
+  .result-card {
+    padding: 16px;
+  }
+  .compact .daily-labels output {
+    font-size: 11px;
+  }
+}
+@media (max-width: 520px) {
+  #dash-root {
+    padding: 14px;
+  }
+  .edition {
+    gap: 6px;
+    font-size: 12px;
+  }
+  .edition strong,
+  .edition span {
+    display: block;
+    line-height: 1.6;
+  }
+  .edition button {
+    padding: 10px;
+  }
+  #edition-caption {
+    white-space: normal;
+    font-size: 12px;
+  }
+  .review-heading {
+    margin: 18px 0 12px;
+  }
+  .review-heading h2 {
+    width: 100%;
+  }
+  .result-card h3 {
+    font-size: 16px;
+  }
+  .compact .current-reading small {
+    display: inline-block;
+    margin-left: 5px;
+  }
+  .current-reading {
+    font-size: 54px;
+  }
+  .daily-labels,
+  .caption {
+    font-size: 11px;
+  }
+  .rule-row {
+    font-size: 12px;
+  }
+  .review-cards,
+  .side-results {
+    gap: 10px;
+  }
+  .ledger-labels {
+    display: none;
+  }
+  .ledger-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 3px 5px;
+    padding: 9px 13px;
+  }
+  .ledger-row .days {
+    text-align: left;
+    color: var(--fg-muted);
+    font-size: 12px;
+  }
+  .ledger-row .days::after {
+    content: ' days';
+  }
+  .ledger-row .method-link {
+    font-size: 14px;
+  }
+  .compact .daily-labels {
+    min-height: 17px;
+  }
+}
+@media print {
+  .experiment,
+  .daily-labels output {
+    display: none;
+  }
+  .result-card {
+    break-inside: avoid;
+  }
+}

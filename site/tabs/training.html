@@ -1,0 +1,264 @@
+<section id="training" class="hd-sec">
+  <h2>Training</h2>
+  <p class="hd-sub" data-text="training.training.sub"></p>
+  <div class="hd-controls">
+    <label>
+      Range
+      <select class="dash-select" id="rng-training" aria-label="Training range">
+        <option value="16">16 weeks</option>
+        <option value="52">1 year</option>
+        <option value="0" selected data-text="training.range.all"></option>
+      </select>
+    </label>
+    <span>Up to 26 weeks draw as bars; longer ranges as weekly dots with an 8-week mean.</span>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="tr-total">
+      <h3>Working sets per week</h3>
+      <div class="hd-chart" data-draw="ch_tr_total"></div>
+    </div>
+    <div class="hd-card" id="tr-legs">
+      <h3>Leg sets per week</h3>
+      <div class="hd-chart" data-draw="ch_tr_legs"></div>
+    </div>
+    <div class="hd-card" id="tr-arms">
+      <h3>Direct arm sets per week</h3>
+      <div class="hd-chart" data-draw="ch_tr_arms"></div>
+    </div>
+    <div class="hd-card" id="tr-sessions">
+      <h3>Sessions per week</h3>
+      <div class="hd-chart" data-draw="ch_tr_sessions"></div>
+    </div>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)" id="tr-lifts">
+    <h3>Key lift e1RM</h3>
+    <div class="hd-controls">
+      <label>
+        Lift
+        <select class="dash-select" id="tr-lift" aria-label="Lift" data-options="training.lifts"></select>
+      </label>
+      <label>
+        Since
+        <select class="dash-select" id="tr-since" aria-label="Since">
+          <option value="365">1 year</option>
+          <option value="730">2 years</option>
+          <option value="0">All</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-legend">
+      <span>
+        <i style="background: var(--chart-reference)"></i>
+        Top-set e1RM (Epley, reps ≤ 12)
+      </span>
+      <span>
+        <i class="hd-dot" style="background: var(--chart-muted)"></i>
+        Top-set weight
+      </span>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_tr_lift"></div>
+  </div>
+</section>
+
+<section id="tr-cuts" class="hd-sec">
+  <h2>Sets by muscle group</h2>
+  <div class="hd-controls">
+    <label>
+      By
+      <select class="dash-select" id="cut-period" aria-label="Period">
+        <option value="week">Week</option>
+        <option value="month" selected>Month</option>
+        <option value="quarter">Quarter</option>
+      </select>
+    </label>
+    <label>
+      Group
+      <select class="dash-select" id="cut-group" aria-label="Muscle group">
+        <option value="sets" selected>All working sets</option>
+        <option value="legs">Legs</option>
+        <option value="back">Back</option>
+        <option value="chest">Chest</option>
+        <option value="shoulders">Shoulders</option>
+        <option value="arms">Arms</option>
+        <option value="core">Core</option>
+      </select>
+    </label>
+  </div>
+  <div class="hd-card"><div class="hd-chart" data-draw="ch_cuts"></div></div>
+  <div class="hd-scroll" style="margin-top: var(--gap-md)">
+    <table class="hd-table">
+      <thead>
+        <tr data-draw="t_cuts_head"></tr>
+      </thead>
+      <tbody data-draw="t_cuts"></tbody>
+    </table>
+  </div>
+  <ul class="hd-fnotes" data-draw="notes" data-section="cuts"></ul>
+</section>
+
+<section id="tr-muscle" class="hd-sec">
+  <h2>Weekly sets per muscle, with partial credit</h2>
+  <p class="hd-lede" data-text="training.tr-muscle.lede"></p>
+  <div class="hd-controls">
+    <label>
+      Window
+      <select class="dash-select" id="ms-win" aria-label="Window">
+        <option value="l4w" selected>Latest 4 weeks</option>
+        <option value="p12w">12 weeks before</option>
+        <option value="y1">Last 12 months</option>
+        <option value="phase_now" data-text="phase.now.long"></option>
+        <option value="phase_before" data-text="phase.before.long"></option>
+      </select>
+    </label>
+    <span data-draw="ms_win_note">—</span>
+  </div>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th>Muscle</th>
+          <th class="hd-r">Sets a week</th>
+          <th class="hd-r hd-lo">Direct only</th>
+          <th class="hd-r">Sessions a week with 2+ sets</th>
+          <th>Band</th>
+          <th class="hd-r hd-lo">vs 12 weeks before</th>
+          <th class="hd-lo">Most of it from</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_ms"></tbody>
+    </table>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Each week, the last 26 weeks</h3>
+    <div class="hd-chart" data-draw="ch_ms" data-weeks="26"></div>
+  </div>
+  <details class="hd-card" style="margin-top: var(--gap-md)">
+    <summary>How each exercise is credited</summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Exercise</th>
+            <th>Credit per set</th>
+            <th class="hd-r">Sets, last 12 months</th>
+            <th class="hd-r hd-lo">All sets</th>
+            <th class="hd-lo">Map from</th>
+            <th class="hd-lo">Note</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_msmap"></tbody>
+      </table>
+    </div>
+  </details>
+</section>
+
+<section id="tr-time" class="hd-sec">
+  <h2>Workout time, effort and efficiency</h2>
+  <div class="hd-tiles" data-draw="wk_tiles"></div>
+  <div class="hd-grid2">
+    <div class="hd-card">
+      <h3>Training minutes a week</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="sw-1"></i>
+          Lifting
+        </span>
+        <span>
+          <i class="sw-2"></i>
+          Cardio (rides, runs, other)
+        </span>
+      </div>
+      <div class="hd-chart" data-draw="ch_wk_min"></div>
+    </div>
+    <div class="hd-card">
+      <h3>Lifting efficiency</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="sw-1"></i>
+          Working sets an hour
+        </span>
+        <span>
+          <i class="sw-2"></i>
+          Hard sets an hour (estimated)
+        </span>
+      </div>
+      <div class="hd-chart" data-draw="ch_wk_eff"></div>
+    </div>
+  </div>
+  <h3 style="margin-top: var(--gap-lg)">By life phase and quarter</h3>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th>Period</th>
+          <th class="hd-r">Training min/wk</th>
+          <th class="hd-r">Lifting</th>
+          <th class="hd-r hd-lo">Cardio</th>
+          <th class="hd-r">Zone 2</th>
+          <th class="hd-r">Intervals/wk</th>
+          <th class="hd-r">Sets/h</th>
+          <th class="hd-r">Hard sets/wk</th>
+          <th class="hd-r hd-lo">Hard leg sets/wk</th>
+          <th class="hd-r hd-lo">lb/min</th>
+          <th class="hd-r hd-lo">TRIMP/wk</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_wk_sum"></tbody>
+    </table>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>The next night after each kind of session</h3>
+    <div class="hd-controls">
+      <label>
+        Outcome that night
+        <select class="dash-select" id="wk-outcome" aria-label="Outcome">
+          <option value="hrv_ln" selected>HRV (% vs your typical night)</option>
+          <option value="lowest_hr">Lowest heart rate (bpm)</option>
+          <option value="total_min">Total sleep (min)</option>
+          <option value="deep_min">Deep sleep (min)</option>
+          <option value="readiness">Readiness next morning (points)</option>
+        </select>
+      </label>
+    </div>
+    <div class="hd-chart" data-draw="ch_wk_fx"></div>
+  </div>
+  <ul class="hd-fnotes" data-draw="notes" data-section="workouts"></ul>
+</section>
+
+<p class="hd-xlink" id="tr-xlink" data-text="training.top.xlink"></p>
+<section id="pl-training" class="hd-sec">
+  <h2>Training habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="training"></ol>
+</section>
+
+<details class="hd-card" id="tr-recent" style="margin-top: var(--gap-md)">
+  <summary>Last 20 sessions (the Boostcamp log)</summary>
+  <div class="hd-scroll">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="workout_date">Date</th>
+          <th data-field="workout_title">Session</th>
+          <th data-field="n_working_sets" class="hd-r">Sets</th>
+          <th data-field="sets_legs" class="hd-r">Legs</th>
+          <th data-field="sets_arms" class="hd-r">Arms</th>
+          <th data-field="sets_trunk" class="hd-r">Trunk</th>
+          <th data-field="volume_lb" class="hd-r">Volume lb</th>
+          <th data-field="exercises">Exercises</th>
+        </tr>
+      </thead>
+      <tbody data-draw="t_recent"></tbody>
+    </table>
+  </div>
+</details>
+<details class="hd-card hd-method" id="notes-training">
+  <summary>Notes on these numbers</summary>
+  <div class="hd-mgroup">
+    <h3>Sets by muscle group</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="cuts" data-method></ul>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Workout time, effort and efficiency</h3>
+    <ul class="hd-fnotes hd-mlist" data-draw="notes" data-section="workouts" data-method></ul>
+  </div>
+</details>

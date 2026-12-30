@@ -1,0 +1,11 @@
+[
+  {"tab":"training","rank":1,"topic":"Sets by muscle group","status":"holds","original":"Back took the most sets.","source":"Sample report","rerun":"Still true: back [[training_cuts.per_wk_back|period=2011-01-01&period_type=phase|1]] sets a week this season.","implication":"Keep the split."},
+  {"tab":"training","rank":2,"topic":"Heart rate during lifting","status":"weaker","original":"Upper-body days ran hotter.","source":"Sample report","rerun":"The gap is smaller now.","implication":"Nothing to change."},
+  {"tab":"food","rank":1,"topic":"Alcohol and next-night sleep","status":"holds","original":"Three drinks or more cost HRV.","source":"Sample report","rerun":"Each drink: HRV [[food_effects.effect|id=hm_drinks_hrv_ln|+1]]%.","implication":"Two at most on a night."},
+  {"tab":"food","rank":2,"topic":"Coffee timing","status":"doesn't hold","original":"Later coffee, worse sleep.","source":"Sample report","rerun":"No clear effect: [[timing_effects.effect|id=tm_last_caf_h_total_min|+0]] min of sleep per hour later.","implication":"Keep coffee before 2 PM anyway."},
+  {"tab":"body","rank":1,"topic":"Legs lean","status":"holds","original":"Legs follow the leg sets.","source":"Sample report","rerun":"Legs lean [[assessments.trend_now|id=l_legs|1]] lb.","implication":"Two leg days a week."},
+  {"tab":"sleep","rank":1,"topic":"Room temperature","status":"reversed","original":"Cooler rooms went with longer sleep.","source":"Sample report","rerun":"Each +1 °F: [[temp_effects.effect|id=tm_room_f_total_min|+1]] min.","implication":"Any setting works."},
+  {"tab":"sleep","rank":2,"topic":"Bedtime","status":"new","original":"Not tested before.","source":"Sample report","rerun":"An hour earlier: [[levers.effect|id=lv_bed_earlier_total_min|+0]] min of sleep.","implication":"The simplest change."},
+  {"tab":"activity","rank":1,"topic":"Zones used here","status":"reference","original":"Zones from a made-up maximum heart rate.","source":"Sample report","rerun":"Still the basis for every zone chart.","implication":"Test it once a year."},
+  {"tab":"activity","rank":2,"topic":"Active energy","status":"holds","original":"Weekends are the most active days.","source":"Sample report","rerun":"Now [[gates.last28_mean|id=active_kcal|0]] kcal a day.","implication":"Nothing to change."}
+]

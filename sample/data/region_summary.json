@@ -1,0 +1,6 @@
+[
+  {"region":"arms","trend_now":17.56,"d_1y":0.41,"from_peak":-0.05,"peak_date":"2011-11-16","sets_12wk":11.7,"sets_peak_era":11.4,"asym_now":1.4,"asym_same_side":5},
+  {"region":"legs","trend_now":46.92,"d_1y":0.65,"from_peak":-0.05,"peak_date":"2011-11-16","sets_12wk":15.7,"sets_peak_era":10.2,"asym_now":1.7,"asym_same_side":6},
+  {"region":"trunk","trend_now":60.68,"d_1y":0.38,"from_peak":-0.19,"peak_date":"2011-08-08","sets_12wk":14.9,"sets_peak_era":11.6,"asym_now":null,"asym_same_side":null},
+  {"region":"gynoid","trend_now":20.63,"d_1y":-0.07,"from_peak":-0.16,"peak_date":"2011-01-31","sets_12wk":11.2,"sets_peak_era":12.5,"asym_now":null,"asym_same_side":null}
+]

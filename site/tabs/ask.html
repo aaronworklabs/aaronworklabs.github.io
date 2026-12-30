@@ -1,0 +1,66 @@
+<section class="ask-area" aria-labelledby="ask-heading">
+  <header class="ask-head">
+    <div>
+      <h2 id="ask-heading">Ask your data</h2>
+      <p id="ask-context"></p>
+    </div>
+    <button type="button" id="ask-clear" class="ask-quiet">Clear conversation</button>
+  </header>
+  <div class="ask-layout">
+    <div class="ask-main">
+      <div class="ask-box">
+        <label class="ask-sr" for="ask-query">Ask a question about this dashboard</label>
+        <textarea
+          id="ask-query"
+          rows="2"
+          maxlength="400"
+          autocomplete="off"
+          spellcheck="false"
+          autocorrect="off"
+          aria-describedby="ask-key"
+          placeholder="What would you like to understand?"
+        ></textarea>
+        <div class="ask-actions">
+          <span id="ask-key">Enter to ask · Shift + Enter for a new line</span>
+          <button id="ask-send" type="button" disabled>Ask <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="ask-model-controls">
+        <span id="ask-mode">Built-in analysis</span>
+        <button type="button" id="ask-enable" class="ask-quiet" hidden>Enable on-device AI</button>
+      </div>
+      <p id="ask-status" role="status" aria-live="polite"></p>
+      <div id="ask-result"></div>
+    </div>
+    <aside class="ask-aside">
+      <section id="ask-recents" hidden>
+        <h3>In this conversation</h3>
+        <div id="ask-history"></div>
+      </section>
+      <section>
+        <h3>Questions to try</h3>
+        <div id="ask-suggestions"></div>
+      </section>
+      <details>
+        <summary>Explore a measure</summary>
+        <div id="ask-measures"></div>
+      </details>
+      <details>
+        <summary>How answers work</summary>
+        <p id="ask-device"></p>
+        <p>
+          The optional language model reads your question and the previous query type, measures and window. The
+          dashboard calculates the results locally. No background upload, account or API key.
+        </p>
+        <p>
+          Built-in analysis recognizes common questions without a model. Try 7, 14, 28, 30 or 90 days. The 28-day
+          comparison uses the prior 90 days. Other windows use the preceding period of equal length.
+        </p>
+        <p>
+          The last ten questions stay in this tab’s memory. Clear them here or reload. Answers describe the record and
+          cannot diagnose a condition.
+        </p>
+      </details>
+    </aside>
+  </div>
+</section>

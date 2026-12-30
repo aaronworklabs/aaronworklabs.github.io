@@ -1,0 +1,348 @@
+{
+  "provider": "myfitnesspal",
+  "units": {
+    "energy": "kcal",
+    "fat": "g",
+    "fiber": "g",
+    "sodium": "g",
+    "protein": "g/kg"
+  },
+  "diary": [
+    {
+      "id": "diary-101",
+      "date": "2024-02-02",
+      "complete": true,
+      "totals": {
+        "calories": 2154,
+        "saturated": 30,
+        "fibre": 27,
+        "sodium_g": 2.462,
+        "protein_per_kg": 1.48
+      }
+    },
+    {
+      "id": "diary-102",
+      "date": "2024-02-03",
+      "complete": true,
+      "totals": {
+        "calories": 2291,
+        "saturated": 22,
+        "fibre": 38,
+        "sodium_g": 2.703,
+        "protein_per_kg": 1.61
+      }
+    },
+    {
+      "id": "diary-103",
+      "date": "2024-02-04",
+      "complete": true,
+      "totals": {
+        "calories": 2428,
+        "saturated": 29,
+        "fibre": 32,
+        "sodium_g": 2.944,
+        "protein_per_kg": 1.33
+      }
+    },
+    {
+      "id": "diary-104",
+      "date": "2024-02-05",
+      "complete": true,
+      "totals": {
+        "calories": 1965,
+        "saturated": 21,
+        "fibre": 26,
+        "sodium_g": 1.985,
+        "protein_per_kg": 1.46
+      }
+    },
+    {
+      "id": "diary-105",
+      "date": "2024-02-06",
+      "complete": true,
+      "totals": {
+        "calories": 2102,
+        "saturated": 28,
+        "fibre": 37,
+        "sodium_g": 2.226,
+        "protein_per_kg": 1.59
+      }
+    },
+    {
+      "id": "diary-106",
+      "date": "2024-02-07",
+      "complete": true,
+      "totals": {
+        "calories": 2239,
+        "saturated": 20,
+        "fibre": 31,
+        "sodium_g": 2.467,
+        "protein_per_kg": 1.31
+      }
+    },
+    {
+      "id": "diary-107",
+      "date": "2024-02-08",
+      "complete": true,
+      "totals": {
+        "calories": 2376,
+        "saturated": 27,
+        "fibre": 25,
+        "sodium_g": 2.708,
+        "protein_per_kg": 1.44
+      }
+    },
+    {
+      "id": "diary-108",
+      "date": "2024-02-09",
+      "complete": true,
+      "totals": {
+        "calories": 1913,
+        "saturated": 19,
+        "fibre": 36,
+        "sodium_g": 2.949,
+        "protein_per_kg": 1.57
+      }
+    },
+    {
+      "id": "diary-109",
+      "date": "2024-02-10",
+      "complete": true,
+      "totals": {
+        "calories": 2050,
+        "saturated": 26,
+        "fibre": 30,
+        "sodium_g": 1.99,
+        "protein_per_kg": 1.29
+      }
+    },
+    {
+      "id": "diary-110",
+      "date": "2024-02-11",
+      "complete": true,
+      "totals": {
+        "calories": 2187,
+        "saturated": 18,
+        "fibre": 24,
+        "sodium_g": 2.231,
+        "protein_per_kg": 1.42
+      }
+    },
+    {
+      "id": "diary-111",
+      "date": "2024-02-12",
+      "complete": true,
+      "totals": {
+        "calories": 2324,
+        "saturated": 25,
+        "fibre": 35,
+        "sodium_g": 2.472,
+        "protein_per_kg": 1.55
+      }
+    },
+    {
+      "id": "diary-112",
+      "date": "2024-02-13",
+      "complete": true,
+      "totals": {
+        "calories": 2461,
+        "saturated": 17,
+        "fibre": 29,
+        "sodium_g": 2.713,
+        "protein_per_kg": 1.27
+      }
+    },
+    {
+      "id": "diary-113",
+      "date": "2024-02-14",
+      "complete": true,
+      "totals": {
+        "calories": 1998,
+        "saturated": 24,
+        "fibre": 23,
+        "sodium_g": 2.954,
+        "protein_per_kg": 1.4
+      }
+    },
+    {
+      "id": "diary-114",
+      "date": "2024-02-15",
+      "complete": true,
+      "totals": {
+        "calories": 2135,
+        "saturated": 16,
+        "fibre": 34,
+        "sodium_g": 1.995,
+        "protein_per_kg": 1.53
+      }
+    },
+    {
+      "id": "diary-115",
+      "date": "2024-02-16",
+      "complete": true,
+      "totals": {
+        "calories": 2272,
+        "saturated": 23,
+        "fibre": 28,
+        "sodium_g": 2.236,
+        "protein_per_kg": 1.25
+      }
+    },
+    {
+      "id": "diary-116",
+      "date": "2024-02-17",
+      "complete": true,
+      "totals": {
+        "calories": 2409,
+        "saturated": 30,
+        "fibre": 22,
+        "sodium_g": 2.477,
+        "protein_per_kg": 1.38
+      }
+    },
+    {
+      "id": "diary-117",
+      "date": "2024-02-18",
+      "complete": true,
+      "totals": {
+        "calories": 1946,
+        "saturated": 22,
+        "fibre": 33,
+        "sodium_g": 2.718,
+        "protein_per_kg": 1.51
+      }
+    },
+    {
+      "id": "diary-118",
+      "date": "2024-02-19",
+      "complete": true,
+      "totals": {
+        "calories": 2083,
+        "saturated": 29,
+        "fibre": 27,
+        "sodium_g": 2.959,
+        "protein_per_kg": 1.23
+      }
+    },
+    {
+      "id": "diary-119",
+      "date": "2024-02-20",
+      "complete": true,
+      "totals": {
+        "calories": 2220,
+        "saturated": 21,
+        "fibre": 38,
+        "sodium_g": 2,
+        "protein_per_kg": 1.36
+      }
+    },
+    {
+      "id": "diary-120",
+      "date": "2024-02-21",
+      "complete": true,
+      "totals": {
+        "calories": 2357,
+        "saturated": 28,
+        "fibre": 32,
+        "sodium_g": 2.241,
+        "protein_per_kg": 1.49
+      }
+    },
+    {
+      "id": "diary-121",
+      "date": "2024-02-22",
+      "complete": true,
+      "totals": {
+        "calories": 1894,
+        "saturated": 20,
+        "fibre": 26,
+        "sodium_g": 2.482,
+        "protein_per_kg": 1.62
+      }
+    },
+    {
+      "id": "diary-122",
+      "date": "2024-02-23",
+      "complete": true,
+      "totals": {
+        "calories": 2031,
+        "saturated": 27,
+        "fibre": 37,
+        "sodium_g": 2.723,
+        "protein_per_kg": 1.34
+      }
+    },
+    {
+      "id": "diary-123",
+      "date": "2024-02-24",
+      "complete": true,
+      "totals": {
+        "calories": 2168,
+        "saturated": 19,
+        "fibre": 31,
+        "sodium_g": 2.964,
+        "protein_per_kg": 1.47
+      }
+    },
+    {
+      "id": "diary-124",
+      "date": "2024-02-25",
+      "complete": true,
+      "totals": {
+        "calories": 2305,
+        "saturated": 26,
+        "fibre": 25,
+        "sodium_g": 2.005,
+        "protein_per_kg": 1.6
+      }
+    },
+    {
+      "id": "diary-125",
+      "date": "2024-02-26",
+      "complete": true,
+      "totals": {
+        "calories": 2442,
+        "saturated": 18,
+        "fibre": 36,
+        "sodium_g": 2.246,
+        "protein_per_kg": 1.32
+      }
+    },
+    {
+      "id": "diary-126",
+      "date": "2024-02-27",
+      "complete": true,
+      "totals": {
+        "calories": 1979,
+        "saturated": 25,
+        "fibre": 30,
+        "sodium_g": 2.487,
+        "protein_per_kg": 1.45
+      }
+    },
+    {
+      "id": "diary-127",
+      "date": "2024-02-28",
+      "complete": true,
+      "totals": {
+        "calories": 2116,
+        "saturated": 17,
+        "fibre": 24,
+        "sodium_g": 2.728,
+        "protein_per_kg": 1.58
+      }
+    },
+    {
+      "id": "diary-128",
+      "date": "2024-02-29",
+      "complete": true,
+      "totals": {
+        "calories": 2253,
+        "saturated": 24,
+        "fibre": 35,
+        "sodium_g": 2.969,
+        "protein_per_kg": 1.3
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {"workout_date":"2011-12-16","workout_title":"Lower body","travel":false,"n_working_sets":14,"sets_legs":7,"sets_arms":2,"sets_trunk":10,"volume_lb":11895,"exercises":"Bench Press · Back Squat · Barbell Row · Pull-Up"},
+  {"workout_date":"2011-12-14","workout_title":"Upper body","travel":false,"n_working_sets":12,"sets_legs":7,"sets_arms":3,"sets_trunk":8,"volume_lb":15664,"exercises":"Cable Curl · Overhead Press · Pull-Up · Back Squat"},
+  {"workout_date":"2011-12-12","workout_title":"Full body","travel":false,"n_working_sets":19,"sets_legs":4,"sets_arms":3,"sets_trunk":4,"volume_lb":8088,"exercises":"Barbell Row · Deadlift · Pull-Up · Overhead Press"},
+  {"workout_date":"2011-12-10","workout_title":"Lower body","travel":false,"n_working_sets":14,"sets_legs":3,"sets_arms":6,"sets_trunk":6,"volume_lb":15842,"exercises":"Barbell Row · Back Squat · Cable Curl · Deadlift"},
+  {"workout_date":"2011-12-08","workout_title":"Upper body","travel":false,"n_working_sets":13,"sets_legs":7,"sets_arms":6,"sets_trunk":5,"volume_lb":8786,"exercises":"Deadlift · Back Squat · Bench Press · Overhead Press"},
+  {"workout_date":"2011-12-06","workout_title":"Full body","travel":false,"n_working_sets":17,"sets_legs":7,"sets_arms":5,"sets_trunk":9,"volume_lb":10402,"exercises":"Cable Curl · Bench Press · Overhead Press · Back Squat"},
+  {"workout_date":"2011-12-04","workout_title":"Lower body","travel":false,"n_working_sets":20,"sets_legs":7,"sets_arms":4,"sets_trunk":7,"volume_lb":13648,"exercises":"Bench Press · Barbell Row · Back Squat · Cable Curl"},
+  {"workout_date":"2011-12-02","workout_title":"Upper body","travel":false,"n_working_sets":16,"sets_legs":3,"sets_arms":2,"sets_trunk":4,"volume_lb":13055,"exercises":"Cable Curl · Pull-Up · Back Squat · Bench Press"},
+  {"workout_date":"2011-11-30","workout_title":"Full body","travel":false,"n_working_sets":17,"sets_legs":3,"sets_arms":3,"sets_trunk":5,"volume_lb":7349,"exercises":"Back Squat · Barbell Row · Deadlift · Bench Press"},
+  {"workout_date":"2011-11-28","workout_title":"Lower body","travel":true,"n_working_sets":13,"sets_legs":8,"sets_arms":6,"sets_trunk":6,"volume_lb":8530,"exercises":"Deadlift · Pull-Up · Back Squat · Bench Press"},
+  {"workout_date":"2011-11-26","workout_title":"Upper body","travel":false,"n_working_sets":14,"sets_legs":3,"sets_arms":5,"sets_trunk":8,"volume_lb":15488,"exercises":"Barbell Row · Deadlift · Pull-Up · Back Squat"},
+  {"workout_date":"2011-11-24","workout_title":"Full body","travel":false,"n_working_sets":18,"sets_legs":6,"sets_arms":3,"sets_trunk":9,"volume_lb":10721,"exercises":"Barbell Row · Pull-Up · Cable Curl · Back Squat"},
+  {"workout_date":"2011-11-22","workout_title":"Lower body","travel":false,"n_working_sets":12,"sets_legs":8,"sets_arms":4,"sets_trunk":7,"volume_lb":11835,"exercises":"Bench Press · Overhead Press · Pull-Up · Deadlift"},
+  {"workout_date":"2011-11-20","workout_title":"Upper body","travel":false,"n_working_sets":18,"sets_legs":7,"sets_arms":6,"sets_trunk":4,"volume_lb":13578,"exercises":"Deadlift · Cable Curl · Back Squat · Pull-Up"},
+  {"workout_date":"2011-11-18","workout_title":"Full body","travel":false,"n_working_sets":14,"sets_legs":8,"sets_arms":2,"sets_trunk":5,"volume_lb":14560,"exercises":"Overhead Press · Barbell Row · Pull-Up · Back Squat"},
+  {"workout_date":"2011-11-16","workout_title":"Lower body","travel":false,"n_working_sets":19,"sets_legs":8,"sets_arms":2,"sets_trunk":9,"volume_lb":15831,"exercises":"Bench Press · Pull-Up · Deadlift · Barbell Row"},
+  {"workout_date":"2011-11-14","workout_title":"Upper body","travel":false,"n_working_sets":13,"sets_legs":8,"sets_arms":5,"sets_trunk":7,"volume_lb":7141,"exercises":"Barbell Row · Pull-Up · Overhead Press · Back Squat"},
+  {"workout_date":"2011-11-12","workout_title":"Full body","travel":false,"n_working_sets":15,"sets_legs":7,"sets_arms":5,"sets_trunk":8,"volume_lb":14928,"exercises":"Deadlift · Pull-Up · Bench Press · Barbell Row"},
+  {"workout_date":"2011-11-10","workout_title":"Lower body","travel":false,"n_working_sets":13,"sets_legs":6,"sets_arms":4,"sets_trunk":4,"volume_lb":12055,"exercises":"Pull-Up · Deadlift · Overhead Press · Barbell Row"},
+  {"workout_date":"2011-11-08","workout_title":"Upper body","travel":false,"n_working_sets":20,"sets_legs":9,"sets_arms":5,"sets_trunk":5,"volume_lb":15839,"exercises":"Cable Curl · Barbell Row · Bench Press · Pull-Up"}
+]

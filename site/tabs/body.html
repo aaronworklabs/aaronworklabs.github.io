@@ -1,0 +1,708 @@
+<section id="body" class="hd-sec">
+  <h2>Body composition</h2>
+  <p class="hd-sub" data-text="body.body.sub"></p>
+  <section id="scan-conflicts" class="hd-card">
+    <h3>Reported scan results disagree</h3>
+    <p>The summary and the original trend file disagree for this scan. Neither has an authoritative report. Changes and records that depend on these readings are withheld. The working tables use the summary for consistency. Normalized measurements and fitted trends remain separate illustrations.</p>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead><tr><th>Date</th><th>Measure</th><th>Unit</th><th>Summary</th><th>Original trend file</th><th>Normalized</th><th>Fitted trend</th></tr></thead>
+        <tbody data-draw="scan_conflicts"></tbody>
+      </table>
+    </div>
+  </section>
+  <div class="hd-tiles">
+    <div class="hd-tile" data-draw="bd_bf"></div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Lean mass, normalized</div>
+      <div class="hd-tile-v">
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="normalized"
+          data-where="metric=lean_tissue_lbs"
+          data-format="1"
+        >
+          —
+        </span>
+        <span class="hd-u">lb</span>
+      </div>
+      <div class="hd-tile-d">
+        Change
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="delta_normalized"
+          data-where="metric=lean_tissue_lbs"
+          data-format="+1"
+        >
+          —
+        </span>
+        vs LSC
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="lsc_gate"
+          data-where="metric=lean_tissue_lbs"
+          data-format="±1"
+        >
+          —
+        </span>
+      </div>
+      <div data-draw="dxs" data-m="lean_tissue_lbs">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Fat mass, normalized</div>
+      <div class="hd-tile-v">
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="normalized"
+          data-where="metric=fat_tissue_lbs"
+          data-format="1"
+        >
+          —
+        </span>
+        <span class="hd-u">lb</span>
+      </div>
+      <div class="hd-tile-d">
+        Change
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="delta_normalized"
+          data-where="metric=fat_tissue_lbs"
+          data-format="+1"
+        >
+          —
+        </span>
+        vs LSC
+        <span data-draw="number" data-source="dexa_lsc" data-field="lsc_gate" data-where="metric=fat_tissue_lbs" data-format="±1">
+          —
+        </span>
+      </div>
+      <div data-draw="dxs" data-m="fat_tissue_lbs">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Trunk lean, normalized</div>
+      <div class="hd-tile-v">
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="normalized"
+          data-where="metric=trunk_lean_lbs"
+          data-format="1"
+        >
+          —
+        </span>
+        <span class="hd-u">lb</span>
+      </div>
+      <div class="hd-tile-d">
+        Change
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="delta_normalized"
+          data-where="metric=trunk_lean_lbs"
+          data-format="+1"
+        >
+          —
+        </span>
+        vs LSC
+        <span data-draw="number" data-source="dexa_lsc" data-field="lsc_gate" data-where="metric=trunk_lean_lbs" data-format="±1">
+          —
+        </span>
+      </div>
+      <div data-draw="dxs" data-m="trunk_lean_lbs">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Legs lean (not correctable)</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="dexa_lsc" data-field="normalized" data-where="metric=legs_lean_lbs" data-format="1">
+          —
+        </span>
+        <span class="hd-u">lb</span>
+      </div>
+      <div class="hd-tile-d">
+        Change
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="delta_normalized"
+          data-where="metric=legs_lean_lbs"
+          data-format="+1"
+        >
+          —
+        </span>
+        vs LSC
+        <span data-draw="number" data-source="dexa_lsc" data-field="lsc_gate" data-where="metric=legs_lean_lbs" data-format="±1">
+          —
+        </span>
+      </div>
+      <div data-draw="dxs" data-m="legs_lean_lbs">—</div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Arms lean (not correctable)</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="dexa_lsc" data-field="normalized" data-where="metric=arms_lean_lbs" data-format="1">
+          —
+        </span>
+        <span class="hd-u">lb</span>
+      </div>
+      <div class="hd-tile-d">
+        Change
+        <span
+          data-draw="number"
+          data-source="dexa_lsc"
+          data-field="delta_normalized"
+          data-where="metric=arms_lean_lbs"
+          data-format="+1"
+        >
+          —
+        </span>
+        vs LSC
+        <span data-draw="number" data-source="dexa_lsc" data-field="lsc_gate" data-where="metric=arms_lean_lbs" data-format="±1">
+          —
+        </span>
+      </div>
+      <div data-draw="dxs" data-m="arms_lean_lbs">—</div>
+    </div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="dx-lsc-card">
+      <h3>Normalized change against measurement noise</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot" style="background: var(--chart-muted)"></i>
+          Undisputed reports only
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--chart-reference)"></i>
+          Normalized
+        </span>
+        <span>Shaded: ±LSC</span>
+      </div>
+      <div class="hd-chart hd-tall" data-draw="ch_dx_lsc"></div>
+    </div>
+    <div class="hd-card" id="dx-trend-card">
+      <h3>Trend with 95% band</h3>
+      <div class="hd-controls">
+        <label>
+          Metric
+          <select class="dash-select" id="dx-metric" aria-label="DEXA metric">
+            <option value="lean_tissue_lbs">Lean mass</option>
+            <option value="fat_tissue_lbs">Fat mass</option>
+            <option value="total_body_fat_pct">Body fat %</option>
+            <option value="trunk_lean_lbs">Trunk lean</option>
+            <option value="legs_lean_lbs">Legs lean</option>
+            <option value="arms_lean_lbs">Arms lean</option>
+            <option value="total_mass_lbs">Total mass</option>
+          </select>
+        </label>
+      </div>
+      <div class="hd-legend">
+        <span>
+          <i style="background: var(--chart-reference)"></i>
+          LOESS trend
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--chart-reference)"></i>
+          Normalized
+        </span>
+        <span>
+          <i class="hd-dot" style="background: var(--chart-muted)"></i>
+          Undisputed reports only
+        </span>
+      </div>
+      <div class="hd-chart hd-tall" data-draw="ch_dx_trend"></div>
+    </div>
+  </div>
+  <div class="hd-grid2">
+    <div class="hd-card" id="dx-bone">
+      <h3>Visceral fat and bone</h3>
+      <div class="hd-tiles">
+        <div class="hd-tile">
+          <div class="hd-tile-l">VAT, latest</div>
+          <div class="hd-tile-v">
+            <span data-draw="number" data-source="dexa_scans" data-field="vat_lb" data-where="last" data-format="2">—</span>
+            <span class="hd-u">lb</span>
+          </div>
+          <div class="hd-tile-d">
+            LSC
+            <span
+              data-draw="number"
+              data-source="dexa_lsc"
+              data-field="lsc_gate"
+              data-where="metric=vat_mass_lbs"
+              data-format="±2"
+            >
+              —
+            </span>
+            lb
+          </div>
+        </div>
+        <div class="hd-tile">
+          <div class="hd-tile-l">Total BMD</div>
+          <div class="hd-tile-v">
+            <span data-draw="number" data-source="dexa_scans" data-field="bmd_total_g_cm2" data-where="last" data-format="3">
+              —
+            </span>
+            <span class="hd-u">g/cm²</span>
+          </div>
+          <div class="hd-tile-d">
+            Change
+            <span
+              data-draw="number"
+              data-source="dexa_lsc"
+              data-field="delta_reported"
+              data-where="metric=bmd_total_g_cm2"
+              data-format="+3"
+            >
+              —
+            </span>
+            vs LSC
+            <span
+              data-draw="number"
+              data-source="dexa_lsc"
+              data-field="lsc_gate"
+              data-where="metric=bmd_total_g_cm2"
+              data-format="±3"
+            >
+              —
+            </span>
+          </div>
+        </div>
+        <div class="hd-tile">
+          <div class="hd-tile-l">BMD Z-score</div>
+          <div class="hd-tile-v">
+            <span data-draw="number" data-source="dexa_scans" data-field="bmd_z" data-where="last" data-format="1">—</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hd-card" id="dx-next">
+      <h3>Next scan checklist</h3>
+      <ul class="hd-check" data-draw="dexa_check"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="bf-balance" class="hd-sec">
+  <h2>Illustrative model of body fat between scans</h2>
+  <p class="hd-lede" data-text="body.bf-balance.lede"></p>
+  <div class="hd-tiles" data-draw="bf_tiles"></div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Body fat at each scan, the estimate after it, and the projection</h3>
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot" style="background: var(--fg)"></i>
+        Scan (normalized), with the 95% range of its own error
+      </span>
+      <span>
+        <i style="background: var(--chart-reference)"></i>
+        Estimate since the latest scan, then the projection (dashed) with its 95% range
+      </span>
+      <span>
+        <i style="background: var(--chart-muted)"></i>
+        Each earlier estimate, from one scan to the next
+      </span>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_bf"></div>
+    <p class="hd-sub" data-text="body.bf-balance.sub"></p>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Each scan against the estimate made before it</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Scan</th>
+            <th class="hd-r">Estimate vs scan (%)</th>
+            <th class="hd-r">Miss (pp)</th>
+            <th class="hd-r hd-lo">Logs half alone</th>
+            <th class="hd-r hd-lo">Scale half alone</th>
+            <th class="hd-r">Earlier method</th>
+            <th class="hd-r">No change</th>
+            <th class="hd-r hd-lo">n: days logged, weights</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_bf_pred"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-text="body.bf-balance.sub-2"></p>
+    <h3 style="margin-top: var(--gap-md)">Why the lines miss the scans</h3>
+    <ul class="hd-fnotes" data-draw="bf_why"></ul>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>The gap, by span</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Span</th>
+            <th class="hd-r hd-lo">Days</th>
+            <th class="hd-r">Logged minus Oura (kcal a day)</th>
+            <th class="hd-r">Stored, from the scans</th>
+            <th class="hd-r">Gap, Oura</th>
+            <th class="hd-r">Gap, Watch</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_bf_span"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-draw="bf_split"></p>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)">
+    <h3>Burn estimates by year</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Year</th>
+            <th class="hd-r">Logged intake (median)</th>
+            <th class="hd-r">Oura total</th>
+            <th class="hd-r">Watch total</th>
+            <th class="hd-r hd-lo">Oura resting</th>
+            <th class="hd-r hd-lo">Watch basal</th>
+            <th class="hd-r hd-lo">Resting from lean mass</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_bf_dev"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-text="body.bf-balance.sub-3"></p>
+  </div>
+  <details class="hd-card" style="margin-top: var(--gap-md)">
+    <summary>
+      The latest 10 scan intervals: logs, burn, what was stored, and the earlier estimate (logs only) against the scan
+    </summary>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th>Interval</th>
+            <th class="hd-r hd-lo">Days</th>
+            <th class="hd-r hd-lo">Days logged</th>
+            <th class="hd-r">Logged in</th>
+            <th class="hd-r">Oura burn</th>
+            <th class="hd-r hd-lo">Watch burn</th>
+            <th class="hd-r">Stored a day</th>
+            <th class="hd-r">Gap</th>
+            <th class="hd-r">Estimate vs scan (%)</th>
+            <th class="hd-r">Miss (pp)</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_bf_iv"></tbody>
+      </table>
+    </div>
+    <p class="hd-sub" data-text="body.bf-balance.sub-4"></p>
+  </details>
+  <ul class="hd-fnotes" data-draw="bf_notes"></ul>
+</section>
+
+<section id="lean-drivers" class="hd-sec">
+  <h2>Training and food against lean mass</h2>
+  <p class="hd-sub" data-text="body.lean-drivers.sub"></p>
+  <div class="hd-card" id="ld-stack">
+    <h3>Lean mass with the training and food behind it</h3>
+    <div class="hd-controls">
+      <label>
+        Range
+        <select class="dash-select" id="rng-lean" aria-label="Lean mass range" data-options="body.lean.ranges"></select>
+      </label>
+    </div>
+    <div class="hd-ld-l">Lean mass, lb: DEXA scans (normalized), their trend and its 95% band</div>
+    <div class="hd-chart hd-ld hd-ld-lean" data-draw="ch_ld" data-p="lean"></div>
+    <div class="hd-ld-l">Working sets per week: weekly bars, the 4-week mean, and the training-volume target</div>
+    <div class="hd-chart hd-ld" data-draw="ch_ld" data-p="sets"></div>
+    <div class="hd-ld-l">
+      Protein, g/kg per day: weekly means and the 4-week mean (the target is
+      <span data-draw="number" data-source="protocols" data-field="threshold" data-where="id=protein" data-format="1">—</span>
+      or more)
+    </div>
+    <div class="hd-chart hd-ld" data-draw="ch_ld" data-p="prot"></div>
+    <div class="hd-ld-l">
+      Net energy, kcal/day:
+      <span class="hd-key">
+        <i style="background: var(--chart-reference)"></i>
+        what the scale says
+      </span>
+      <span class="hd-key">
+        <i class="hd-key-dash"></i>
+        intake minus Apple's burn, 4-week mean
+      </span>
+    </div>
+    <div class="hd-chart hd-ld hd-ld-net" data-draw="ch_ld" data-p="net"></div>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)" id="ld-blocks">
+    <h3>Half-years: what went in, and what lean did</h3>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th data-field="block">Half-year</th>
+            <th data-field="sets_wk" class="hd-r">Sets/wk</th>
+            <th data-field="legs_sets_wk" class="hd-r">Legs</th>
+            <th data-field="arms_sets_wk" class="hd-r">Arms</th>
+            <th data-field="protein_g_kg" class="hd-r">Protein g/kg</th>
+            <th data-field="kcal_in" class="hd-r">Intake</th>
+            <th data-field="burn_kcal" class="hd-r">Apple burn</th>
+            <th data-field="net_scale" class="hd-r">Net, scale</th>
+            <th data-field="net_apple" class="hd-r">Net, Apple</th>
+            <th data-field="lean_change" class="hd-r">Lean Δ</th>
+            <th data-field="legs_change" class="hd-r">Legs Δ</th>
+            <th data-field="arms_change" class="hd-r">Arms Δ</th>
+            <th data-field="fat_change" class="hd-r">Fat Δ</th>
+            <th data-field="n_scans" class="hd-r">Scans</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_lean_blocks"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="hd-card" style="margin-top: var(--gap-md)" id="dexa-windows">
+    <h3>Scan by scan</h3>
+    <div class="hd-controls">
+      <label>
+        <input type="checkbox" id="win-all" />
+        Show all intervals
+      </label>
+    </div>
+    <div class="hd-scroll">
+      <table class="hd-table">
+        <thead>
+          <tr>
+            <th data-field="scan_date">Scan</th>
+            <th data-field="days" class="hd-r">Days</th>
+            <th data-field="lean_change_norm" class="hd-r">Lean Δ</th>
+            <th data-field="fat_change_norm" class="hd-r">Fat Δ</th>
+            <th data-field="sets_wk" class="hd-r">Sets/wk</th>
+            <th data-field="legs_sets_wk" class="hd-r">Legs</th>
+            <th data-field="arms_sets_wk" class="hd-r">Arms</th>
+            <th data-field="leg_sessions_wk" class="hd-r">Leg days/wk</th>
+            <th data-field="protein_g_kg" class="hd-r">Protein g/kg</th>
+            <th data-field="kcal" class="hd-r">Intake</th>
+            <th data-field="burn_kcal" class="hd-r">Apple burn</th>
+            <th data-field="net_kcal_scale" class="hd-r">Net, scale</th>
+            <th data-field="net_kcal_apple" class="hd-r">Net, Apple</th>
+            <th data-field="weight_trend_change" class="hd-r">Weight Δ</th>
+            <th data-field="steps" class="hd-r">Steps</th>
+            <th data-field="sleep_hm" class="hd-r">Sleep</th>
+            <th data-field="hrv_ms" class="hd-r">HRV ms</th>
+            <th data-field="satfat_g" class="hd-r">Sat fat</th>
+            <th data-field="fiber_g" class="hd-r">Fiber</th>
+          </tr>
+        </thead>
+        <tbody data-draw="t_windows_dexa"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="lean-attr" class="hd-sec">
+  <h2>What explains the lean and fat changes</h2>
+  <div class="hd-grid2">
+    <div class="hd-card" id="la-energy">
+      <h3>Calories, net energy and protein</h3>
+      <p class="hd-lede" data-text="body.lean-attr.lede"></p>
+      <h3 style="margin-top: var(--gap-md)">Link per 1 SD of each measure</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot sw-1"></i>
+          Lean
+        </span>
+        <span>
+          <i class="hd-dot sw-2"></i>
+          Fat
+        </span>
+        <span>Filled: 95% interval excludes zero</span>
+      </div>
+      <div class="hd-chart" data-draw="la_forest" data-grp="energy"></div>
+      <h3 style="margin-top: var(--gap-md)">Each interval</h3>
+      <div class="hd-controls">
+        <label>
+          Measure
+          <select
+            class="dash-select"
+            data-draw="la_pick"
+            data-grp="energy"
+            data-lead="fat"
+            id="la-x-energy"
+            aria-label="Measure"
+          ></select>
+        </label>
+      </div>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot sw-1"></i>
+          Lean
+        </span>
+        <span>
+          <i class="hd-dot sw-2"></i>
+          Fat
+        </span>
+        <span>Line: fit with its 95% band (dashed: interval includes zero)</span>
+      </div>
+      <div class="hd-chart hd-tall" data-draw="la_scatter" data-grp="energy" data-outs="lean fat" data-pick="la-x-energy"></div>
+    </div>
+    <div class="hd-card" id="la-volume">
+      <h3>Lifting volume</h3>
+      <p class="hd-lede" data-text="body.lean-attr.lede-2"></p>
+      <h3 style="margin-top: var(--gap-md)">Link per 1 SD of each measure</h3>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot sw-1"></i>
+          Lean
+        </span>
+        <span>
+          <i class="hd-dot sw-2"></i>
+          Fat
+        </span>
+        <span>Filled: 95% interval excludes zero</span>
+      </div>
+      <div class="hd-chart" data-draw="la_forest" data-grp="volume"></div>
+      <h3 style="margin-top: var(--gap-md)">Each interval</h3>
+      <div class="hd-controls">
+        <label>
+          Measure
+          <select
+            class="dash-select"
+            data-draw="la_pick"
+            data-grp="volume"
+            data-lead="lean"
+            id="la-x-volume"
+            aria-label="Measure"
+          ></select>
+        </label>
+      </div>
+      <div class="hd-legend">
+        <span>
+          <i class="hd-dot sw-1"></i>
+          Lean
+        </span>
+        <span>Line: fit with its 95% band (dashed: interval includes zero)</span>
+      </div>
+      <div class="hd-chart hd-tall" data-draw="la_scatter" data-grp="volume" data-outs="lean" data-pick="la-x-volume"></div>
+    </div>
+  </div>
+</section>
+
+<section id="region-attr" class="hd-sec">
+  <h2>Muscle groups against regional lean</h2>
+  <div class="hd-controls">
+    <label>
+      Region
+      <select class="dash-select" id="ra-region" aria-label="Region">
+        <option value="arms" selected>Arms</option>
+        <option value="legs">Legs</option>
+        <option value="trunk">Trunk</option>
+        <option value="gynoid">Glutes and hips (gynoid)</option>
+      </select>
+    </label>
+  </div>
+  <p class="hd-lede" data-text="body.region-attr.lede"></p>
+  <div class="hd-grid2">
+    <div class="hd-card" id="ra-over-time">
+      <h3>Over time</h3>
+      <div class="hd-ld-l">Lean mass at each scan, lb</div>
+      <div class="hd-chart hd-ld-lean" data-draw="ra_chart" data-part="lean"></div>
+      <div class="hd-ld-l">Working sets a week for this region</div>
+      <div class="hd-chart hd-ld" data-draw="ra_chart" data-part="sets"></div>
+    </div>
+    <div class="hd-card" id="ra-intervals">
+      <h3>Each scan interval</h3>
+      <div class="hd-chart hd-tall" data-draw="ra_scatter"></div>
+    </div>
+  </div>
+  <div class="hd-scroll" style="margin-top: var(--gap-md)">
+    <table class="hd-table">
+      <thead>
+        <tr>
+          <th data-field="label">Region</th>
+          <th data-field="trend_now" class="hd-r">Trend, lb</th>
+          <th data-field="d_1y" class="hd-r">12 months</th>
+          <th data-field="from_peak_txt" class="hd-r">From peak</th>
+          <th data-field="sets_12wk" class="hd-r">Sets/wk, last 12</th>
+          <th data-field="sets_peak_era" class="hd-r" data-text="body.region.peak-window"></th>
+          <th data-field="link_txt" class="hd-r">Per +5 sets/wk (95%)</th>
+          <th data-field="acute" class="hd-r">Week before scan, per +10 sets</th>
+          <th data-field="verdict">Read</th>
+          <th data-field="asym_txt" class="hd-r">Right vs left</th>
+        </tr>
+      </thead>
+      <tbody data-draw="ra_table"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="weight" class="hd-sec">
+  <h2>Weight and blood pressure</h2>
+  <div class="hd-banner" data-draw="stale_banner" data-k="Withings">—</div>
+  <div class="hd-tiles">
+    <div class="hd-tile">
+      <div class="hd-tile-l">7-day mean, last reading</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="weight_daily" data-field="weight_7d" data-where="last" data-format="1">—</span>
+        <span class="hd-u">lb</span>
+      </div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">29-day trend</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="weight_daily" data-field="trend_29d" data-where="last" data-format="1">—</span>
+        <span class="hd-u">lb</span>
+      </div>
+    </div>
+    <div class="hd-tile">
+      <div class="hd-tile-l">Rate</div>
+      <div class="hd-tile-v">
+        <span data-draw="number" data-source="weight_daily" data-field="rate_lb_wk" data-where="last" data-format="+2">—</span>
+        <span class="hd-u">lb/week</span>
+      </div>
+    </div>
+  </div>
+  <div class="hd-controls">
+    <label>
+      Range
+      <select class="dash-select" id="rng-weight" aria-label="Weight range">
+        <option value="365">1 year</option>
+        <option value="1095" selected>3 years</option>
+        <option value="0">All</option>
+      </select>
+    </label>
+  </div>
+  <div class="hd-card" id="wt-chart">
+    <div class="hd-legend">
+      <span>
+        <i class="hd-dot" style="background: var(--chart-muted)"></i>
+        Morning weight
+      </span>
+      <span>
+        <i style="background: var(--chart-muted)"></i>
+        7-day mean
+      </span>
+      <span>
+        <i style="background: var(--chart-reference)"></i>
+        29-day trend
+      </span>
+    </div>
+    <div class="hd-chart hd-tall" data-draw="ch_weight"></div>
+  </div>
+</section>
+<section id="pl-body" class="hd-sec">
+  <h2>Body composition habits and checks</h2>
+  <ol class="pl-list" data-draw="pl_list" data-tab="body"></ol>
+</section>
+
+
+<details class="hd-card hd-method" id="notes-body">
+  <summary>Notes on these numbers</summary>
+  <div class="hd-mgroup">
+    <h3>Muscle groups against regional lean</h3>
+    <div class="hd-mnote"><p class="hd-note" data-draw="ra_alt"></p></div>
+  </div>
+  <div class="hd-mgroup">
+    <h3>Weight and blood pressure</h3>
+    <div class="hd-mnote"><p class="hd-note" data-draw="bp">—</p></div>
+  </div>
+</details>

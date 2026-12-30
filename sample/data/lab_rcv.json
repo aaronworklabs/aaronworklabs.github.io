@@ -1,0 +1,18 @@
+[
+  {"biomarker":"Apolipoprotein B (ApoB)","label":"ApoB","group":"Lipids","cvi_pct":6.9,"cva_pct":3,"rcv_pct":17.6,"note":null},
+  {"biomarker":"LDL-Cholesterol","label":"LDL-C","group":"Lipids","cvi_pct":8.3,"cva_pct":2.7,"rcv_pct":23.4,"note":null},
+  {"biomarker":"HDL-Cholesterol","label":"HDL-C","group":"Lipids","cvi_pct":5.8,"cva_pct":2.9,"rcv_pct":16.8,"note":null},
+  {"biomarker":"Triglycerides","label":"Triglycerides","group":"Lipids","cvi_pct":20,"cva_pct":3.5,"rcv_pct":56.1,"note":null},
+  {"biomarker":"Non-HDL Cholesterol","label":"Non-HDL-C","group":"Lipids","cvi_pct":7.4,"cva_pct":2.2,"rcv_pct":21,"note":null},
+  {"biomarker":"Lipoprotein (a)","label":"Lp(a)","group":"Lipids","cvi_pct":8.5,"cva_pct":4,"rcv_pct":25,"note":"Set by genes, so one test is enough."},
+  {"biomarker":"Hemoglobin A1c (HbA1c)","label":"HbA1c","group":"Glucose","cvi_pct":1.6,"cva_pct":1.1,"rcv_pct":5.4,"note":null},
+  {"biomarker":"Glucose","label":"Glucose","group":"Glucose","cvi_pct":5,"cva_pct":2,"rcv_pct":14.9,"note":null},
+  {"biomarker":"Insulin","label":"Insulin","group":"Glucose","cvi_pct":25.4,"cva_pct":6,"rcv_pct":72,"note":null},
+  {"biomarker":"High-Sensitivity C-Reactive Protein (hs-CRP)","label":"hs-CRP","group":"Inflammation","cvi_pct":42.2,"cva_pct":7,"rcv_pct":119,"note":null},
+  {"biomarker":"Alanine Aminotransferase (ALT)","label":"ALT","group":"Liver","cvi_pct":10.1,"cva_pct":3.4,"rcv_pct":29.5,"note":null},
+  {"biomarker":"Vitamin D","label":"Vitamin D","group":"Nutrients","cvi_pct":6.8,"cva_pct":6,"rcv_pct":25,"note":null},
+  {"biomarker":"Ferritin","label":"Ferritin","group":"Nutrients","cvi_pct":12.8,"cva_pct":4.4,"rcv_pct":37.5,"note":null},
+  {"biomarker":"Creatinine","label":"Creatinine","group":"Kidney","cvi_pct":4.4,"cva_pct":2.6,"rcv_pct":14.3,"note":null},
+  {"biomarker":"Thyroid Stimulating Hormone (TSH)","label":"TSH","group":"Thyroid","cvi_pct":17.7,"cva_pct":3.9,"rcv_pct":50.1,"note":null},
+  {"biomarker":"Sample marker with no estimate","label":"No estimate","group":"Other","cvi_pct":null,"cva_pct":null,"rcv_pct":null,"note":"No published estimate."}
+]

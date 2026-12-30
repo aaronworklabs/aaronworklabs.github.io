@@ -1,0 +1,6 @@
+[
+  {"rank":1,"kind":"off_track","claim_type":"measured change","tier":"B","as_of":"2011-12-17","finding":"Saturated fat went from [[gates.prior90_mean|id=satfat|1]] to [[gates.last28_mean|id=satfat|1]] g a day.","action":"Review included days against the example target."},
+  {"rank":2,"kind":"favorable","claim_type":"measured change","tier":"B","as_of":"2011-12-17","finding":"HRV rose by [[gates.delta|id=hrv|+1]] ms.","action":null},
+  {"rank":3,"kind":"off_track","claim_type":"context","tier":"B","as_of":"2011-12-17","finding":"Steps off track: [[protocol_status.roll_l4w|id=steps|1]] steps a day on the 4-week average.","action":"Target: >= 8,000 a day (weekly mean)."},
+  {"rank":4,"kind":"off_track","claim_type":"context","tier":"B","as_of":"2011-12-17","finding":"Saturated fat off track: [[protocol_status.roll_l4w|id=satfat|1]] g a day on the 4-week average.","action":"Target: < 25 g a day (weekly mean)."}
+]
